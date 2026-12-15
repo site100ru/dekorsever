@@ -310,7 +310,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card5.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card5.jpg" class="img-fluid" alt="Синяя кухня в классическом стиле с винным стеллажом, витринами, островом и деревянной столешницей" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -324,7 +324,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card6.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card6.jpg" class="img-fluid" alt="Бирюзовый комод с девятью ящиками и латунными ручками после покраски, на фоне кирпичной стены" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -338,7 +338,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card7.jpg" class="img-fluid" alt="" decoding="async" fetchpriority="high" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card7.jpg" class="img-fluid" alt="Две розовые межкомнатные двери с филёнкой, одна со стеклом, в интерьере с серо-синей стеной" decoding="async" fetchpriority="high" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -352,7 +352,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card8.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card8.jpg" class="img-fluid" alt="Деревянная лестница с белыми балясинами и тёмными окрашенными ступенями в доме" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -374,7 +374,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card9.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card9.jpg" class="img-fluid" alt="Красные окрашенные фасады с рамочной фрезеровкой, крупный план эмалевого покрытия" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -388,7 +388,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card10.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card10.jpg" class="img-fluid" alt="Образцы шпона с выразительной текстурой древесины рыжих и серых оттенков" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -402,7 +402,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card11.jpg" class="img-fluid" alt="" decoding="async" fetchpriority="high" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card11.jpg" class="img-fluid" alt="Окрашенные деревянные рейки с проявленным рисунком древесины в рыжих и синих тонах" decoding="async" fetchpriority="high" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -416,7 +416,7 @@ get_header("3"); ?>
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card12.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card12.jpg" class="img-fluid" alt="Срез ЛДСП с цветным жёлтым и оранжевым покрытием, крупный план кромки плиты" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -446,72 +446,72 @@ get_header("3"); ?>
 				<div class="carousel-item active">
 					<div class="row">
 						<div class="col-6 position-relative">
-							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" class="d-block w-100" alt="..." style="border-radius: 10px;">
+							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" class="d-block w-100" alt="Белые рамочные фасады с декоративной патиной и орнаментом на просушке после покраски" style="border-radius: 10px;">
 						</div>
 						<div class="col-6 position-relative">
-							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" class="d-block w-100" alt="..." style="border-radius: 10px;">
+							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" class="d-block w-100" alt="Кухонные фасады из МДФ с фигурной фрезеровкой и патиной, крупный план с фарфоровой ручкой" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-6 position-relative">
-							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-1.webp" class="d-block w-100" alt="..." style="border-radius: 10px;">
+							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-1.webp" class="d-block w-100" alt="Окрашенные в белый цвет точёные ножки для мебели с серебристой патиной" style="border-radius: 10px;">
 						</div>
 						<div class="col-6 position-relative">
-							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-2.webp" class="d-block w-100" alt="..." style="border-radius: 10px;">
+							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-2.webp" class="d-block w-100" alt="Три белые точёные ножки с золотистой патиной на просушке после покраски" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-4 position-relative">
-							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-3.webp" class="d-block w-100" alt="..." style="border-radius: 10px;">
+							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-3.webp" class="d-block w-100" alt="Белая точёная ножка с золотистыми канавками и золотой патиной, вид крупно" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-4.webp" class="d-block w-100" alt="..." style="border-radius: 10px;">
+							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-4.webp" class="d-block w-100" alt="Белый стул с золотой патиной на резных ножках после покраски, вид на сиденье и ножку" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-5.webp" class="d-block w-100" alt="..." style="border-radius: 10px;">
-						</div>
-					</div>
-				</div>
-				<div class="carousel-item">
-					<div class="row">
-						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-6.webp" alt="..." style="border-radius: 10px;">
-						</div>
-						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-7.webp" alt="..." style="border-radius: 10px;">
-						</div>
-						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-8.webp" alt="..." style="border-radius: 10px;">
+							<img class="slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-5.webp" class="d-block w-100" alt="Окрашенный в белый цвет стул с золотым декором и резьбой на ножках, вид сверху" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-9.webp" alt="..." style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-6.webp" alt="Точёная балясина с резным декором, окрашенная белой эмалью, в покрасочной камере" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-10.webp" alt="..." style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-7.webp" alt="Тёмный деревянный стул с резной спинкой и рифлёная колонна после покраски и тонировки" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-11.webp" alt="..." style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-8.webp" alt="Деревянная этажерка-тумба с точёными стойками, окрашенная в тёмный цвет с лаком" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-12.webp" alt="..." style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-9.webp" alt="Двухдверный шкаф с бирюзовыми фасадами, золотистой окантовкой и открытыми полками на чёрных ножках" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-13.webp" alt="..." style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-10.webp" alt="Бирюзовая тумба под раковину на металлических ножках с золотистой окантовкой фасадов" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-14.webp" alt="..." style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-11.webp" alt="Голубая тумба-буфет с деревянной столешницей, стеклянными дверцами и рамочными фасадами" style="border-radius: 10px;">
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="row">
+						<div class="col-4 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-12.webp" alt="Серо-голубой комод с шестью ящиками, золотистыми ручками и ребристой отделкой на тонких ножках" style="border-radius: 10px;">
+						</div>
+						<div class="col-4 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-13.webp" alt="Две подставки-тумбы граненой формы с чёрным глянцем и вставками из шпона дуба" style="border-radius: 10px;">
+						</div>
+						<div class="col-4 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-14.webp" alt="Детский кукольный домик, окрашенный в голубой цвет, с окнами, ставнями и открытой дверью" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
@@ -531,52 +531,52 @@ get_header("3"); ?>
 		<div id="carouselExampleMb" class="carousel slide Mb"><!-- data-bs-ride="carousel" -->
 			<div class="carousel-inner">
 				<div class="carousel-item active">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" alt="Slide 1" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" alt="Белые рамочные фасады с декоративной патиной и орнаментом на просушке после покраски" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" alt="Кухонные фасады из МДФ с фигурной фрезеровкой и патиной, крупный план с фарфоровой ручкой" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-1.webp" alt="Slide 3" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-1.webp" alt="Окрашенные в белый цвет точёные ножки для мебели с серебристой патиной" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-2.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-2.webp" alt="Три белые точёные ножки с золотистой патиной на просушке после покраски" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-3.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-3.webp" alt="Белая точёная ножка с золотистыми канавками и золотой патиной, вид крупно" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-4.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-4.webp" alt="Белый стул с золотой патиной на резных ножках после покраски, вид на сиденье и ножку" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-5.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-5.webp" alt="Окрашенный в белый цвет стул с золотым декором и резьбой на ножках, вид сверху" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-6.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-6.webp" alt="Точёная балясина с резным декором, окрашенная белой эмалью, в покрасочной камере" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-7.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-7.webp" alt="Тёмный деревянный стул с резной спинкой и рифлёная колонна после покраски и тонировки" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-8.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-8.webp" alt="Деревянная этажерка-тумба с точёными стойками, окрашенная в тёмный цвет с лаком" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-9.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-9.webp" alt="Двухдверный шкаф с бирюзовыми фасадами, золотистой окантовкой и открытыми полками на чёрных ножках" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-10.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-10.webp" alt="Бирюзовая тумба под раковину на металлических ножках с золотистой окантовкой фасадов" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-11.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-11.webp" alt="Голубая тумба-буфет с деревянной столешницей, стеклянными дверцами и рамочными фасадами" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-12.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-12.webp" alt="Серо-голубой комод с шестью ящиками, золотистыми ручками и ребристой отделкой на тонких ножках" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-13.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-13.webp" alt="Две подставки-тумбы граненой формы с чёрным глянцем и вставками из шпона дуба" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-14.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/painting-portfolio-img-14.webp" alt="Детский кукольный домик, окрашенный в голубой цвет, с окнами, ставнями и открытой дверью" style="border-radius: 10px;">
 				</div>
 			</div>
 			<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleMb" data-bs-slide="prev">
@@ -658,7 +658,7 @@ get_header("3"); ?>
 	<div class="container">
 		<div class="row justify-content-between">
 			<div class="col-12 col-lg-6 order-2 order-lg-first text-center">
-				<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
+				<img alt="Светлая кухня-столовая с белым низом, верхними шкафами цвета капучино и подсветкой рабочей зоны" src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
 			</div>
 			<div class="col-12 col-lg-5 offset-lg-1 order-1 order-lg-last mb-5 mb-lg-0 about" style="padding-left: 24px;">
 				<h2 class="mb-3">О нас</h2>

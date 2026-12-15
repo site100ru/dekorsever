@@ -44,7 +44,7 @@
 					<div class="col-md-4 mb-5 project-entry">
 						<a>
 							<div class="figure rounded shadow">
-								<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-1.jpg" class="img-fluid">
+								<img alt="Эскиз кухни с чертежом размеров и классическими кремовыми фасадами с витринами для кухни на заказ" src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-1.jpg" class="img-fluid">
 							</div>
 						</a>
 						<h3 class="mb-3">Выезд замерщика и 3D-проект абсолютно бесплато!</h3>
@@ -54,7 +54,7 @@
 					<div class="col-md-4 mb-5 project-entry">
 						<a>
 							<div class="figure rounded shadow">
-								<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-3.jpg" class="img-fluid">
+								<img alt="Угловая кухня со светлыми деревянными фасадами, встроенной техникой и обеденным столом в интерьере" src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-3.jpg" class="img-fluid">
 							</div>
 						</a>
 						<h3 class="mb-2">Рассрочка на все 0%</h3>
@@ -64,7 +64,7 @@
 					<div class="col-md-4 mb-5 project-entry">
 						<a>
 							<div class="figure rounded shadow">
-								<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-4.jpg" class="img-fluid">
+								<img alt="Мастер-сборщик показывает большой палец на кухне с кремовыми фасадами и встроенными духовыми шкафами" src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-4.jpg" class="img-fluid">
 							</div>
 						</a>
 						<h3 class="mb-3">Бесплатная доставка в пределах МКАД</h3>
@@ -74,7 +74,7 @@
 					<div class="col-md-4 mb-5 project-entry">
 						<a>
 							<div class="figure rounded shadow">
-								<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-5.jpg" class="img-fluid">
+								<img alt="Набор встроенной бытовой техники для кухни: духовые шкафы, варочные панели, микроволновка и посудомойка" src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-5.jpg" class="img-fluid">
 							</div>
 						</a>
 						<h3 class="mb-2">Индивидуальные подарки</h3>
@@ -84,7 +84,7 @@
 					<div class="col-md-4 mb-5 project-entry">
 						<a>
 							<div class="figure rounded shadow">
-								<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-6.jpg" class="img-fluid">
+								<img alt="Прямая кухня с оранжевыми глянцевыми фасадами в алюминиевых рамках и белыми нижними ящиками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-6.jpg" class="img-fluid">
 							</div>
 						</a>
 						<h3 class="mb-2">Индивидуальная скидка 10%</h3>
@@ -94,7 +94,7 @@
 					<div class="col-md-4 mb-5 project-entry">
 						<a>
 							<div class="figure rounded shadow">
-								<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-7.jpg" class="img-fluid">
+								<img alt="Пара обсуждает проект и рассматривает каталог мебели у окна перед заказом кухни от производителя" src="<?php echo get_stylesheet_directory_uri(); ?>/img/actions/action-img-7.jpg" class="img-fluid">
 							</div>
 						</a>
 						<h3 class="mb-3">Скидки новоселам</h3>

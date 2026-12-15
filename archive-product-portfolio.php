@@ -379,7 +379,7 @@
 			<div class="col-md-7"></div>
 		</div>
 	</div>
-	<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/order-left-gradient-section-img.jpg" class="w-100 d-md-none">
+	<img alt="Угловая кухня с серыми и белыми рамочными фасадами, деревянной столешницей и встроенной техникой" src="<?php echo get_stylesheet_directory_uri(); ?>/img/order-left-gradient-section-img.jpg" class="w-100 d-md-none">
 </section>
 <!-- /ORDER LEFT GRADIENT SECTION -->
 
@@ -390,7 +390,7 @@
 	<div class="container">	
 		<div class="row justify-content-between">		
 			<div class="col-12 col-lg-6 order-2 order-lg-first text-center">
-				<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
+				<img alt="Светлая кухня-столовая с белым низом, верхними шкафами цвета капучино и подсветкой рабочей зоны" src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
 			</div>
 			<div class="col-12 col-lg-5 offset-lg-1 order-1 order-lg-last mb-5 mb-lg-0 ps-lg-5">
 				<h2 class="mb-3">О нас</h2>
@@ -720,7 +720,7 @@
 			</div>
 		</div>
 	</div>
-	<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/order-right-gradient-section-img.jpg" class="w-100 d-md-none">
+	<img alt="Современная кухня-остров с серыми матовыми фасадами, нишей с подсветкой и вытяжкой над островом" src="<?php echo get_stylesheet_directory_uri(); ?>/img/order-right-gradient-section-img.jpg" class="w-100 d-md-none">
 </section>
 <!-- /ORDER RIGHT GRADIENT SECTION -->
 

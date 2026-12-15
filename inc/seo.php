@@ -467,7 +467,56 @@ function dekorsever_alt_context() {
 }
 
 /**
- * Дописывает alt всем <img> в HTML-странице, у которых его нет, он пустой или "...".
+ * alt из медиатеки: «файл в uploads (_wp_attached_file) → _wp_attachment_image_alt».
+ * Нужен для картинок, которые шаблоны выводят по URL (портфолио: мета _img-N), а не через wp_get_attachment_image().
+ * Один запрос, кэш в transient; сбрасывается при изменении alt в админке.
+ */
+function dekorsever_img_alt_map() {
+	static $map = null;
+	if ( null !== $map ) {
+		return $map;
+	}
+	$map = get_transient( 'dekorsever_img_alt_map' );
+	if ( ! is_array( $map ) ) {
+		global $wpdb;
+		$rows = $wpdb->get_results(
+			"SELECT f.meta_value AS file, a.meta_value AS alt
+			 FROM {$wpdb->postmeta} f
+			 JOIN {$wpdb->postmeta} a ON a.post_id = f.post_id AND a.meta_key = '_wp_attachment_image_alt'
+			 WHERE f.meta_key = '_wp_attached_file' AND a.meta_value <> ''"
+		);
+		$map = [];
+		foreach ( $rows as $row ) {
+			$map[ $row->file ] = $row->alt;
+		}
+		set_transient( 'dekorsever_img_alt_map', $map, DAY_IN_SECONDS );
+	}
+	return $map;
+}
+
+foreach ( [ 'added_post_meta', 'updated_post_meta', 'deleted_post_meta' ] as $dekorsever_hook ) {
+	add_action( $dekorsever_hook, function ( $meta_id, $post_id, $meta_key ) {
+		if ( '_wp_attachment_image_alt' === $meta_key || '_wp_attached_file' === $meta_key ) {
+			delete_transient( 'dekorsever_img_alt_map' );
+		}
+	}, 10, 3 );
+}
+
+/** alt из медиатеки по src картинки из uploads или null. */
+function dekorsever_img_alt_lookup( $src ) {
+	$pos = strpos( $src, '/wp-content/uploads/' );
+	if ( false === $pos ) {
+		return null;
+	}
+	$key = rawurldecode( strtok( substr( $src, $pos + 20 ), '?#' ) );
+	$key = preg_replace( '/-\d+x\d+(?=\.\w+$)/', '', $key );
+	$map = dekorsever_img_alt_map();
+	return isset( $map[ $key ] ) ? $map[ $key ] : null;
+}
+
+/**
+ * Дописывает alt всем <img> в HTML-странице: для uploads — из медиатеки (dekorsever_img_alt_map()),
+ * иначе — тем, у которых его нет, он пустой или "...".
  * Иконки (/img/ico/, .svg) — декоративные: alt="".
  * Остальные — «<заголовок страницы> — фото N».
  */
@@ -484,10 +533,15 @@ function dekorsever_fix_img_alts( $html ) {
 	$n       = 0;
 	return preg_replace_callback( '/<img\b[^>]*>/i', function ( $m ) use ( $context, &$n ) {
 		$tag = $m[0];
+		preg_match( '/\ssrc\s*=\s*(["\'])(.*?)\1/is', $tag, $s );
+		$mapped = isset( $s[2] ) ? dekorsever_img_alt_lookup( $s[2] ) : null;
+		if ( null !== $mapped && '' !== $mapped ) {
+			$tag = preg_replace( '/\salt\s*=\s*(["\']).*?\1/is', '', $tag );
+			return preg_replace( '/^<img\b/i', '<img alt="' . esc_attr( $mapped ) . '"', $tag );
+		}
 		if ( preg_match( '/\salt\s*=\s*(["\'])(.*?)\1/is', $tag, $a ) && '' !== trim( $a[2] ) && '...' !== trim( $a[2] ) ) {
 			return $tag; // alt уже осмысленный
 		}
-		preg_match( '/\ssrc\s*=\s*(["\'])(.*?)\1/is', $tag, $s );
 		$src        = isset( $s[2] ) ? $s[2] : '';
 		$decorative = false !== strpos( $src, '/img/ico/' ) || preg_match( '/\.svg(\?|$)/i', $src );
 		$alt        = $decorative ? '' : $context . ' — фото ' . ( ++$n );

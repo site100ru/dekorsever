@@ -512,7 +512,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-1" name="quostion-2-1" class="checkbox" value="Прямая">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-1.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки прямой кухни с мойкой и варочной панелью в один ряд вдоль стены" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Прямая</h3>
@@ -522,7 +522,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-2" name="quostion-2-1" class="checkbox" value="Угловая">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-2.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки угловой кухни с закруглённым углом, мойкой и варочной панелью" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Угловая</h3>
@@ -532,7 +532,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-3" name="quostion-2-1" class="checkbox" value="П-образная">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-3.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки П-образной кухни с мойкой и варочной панелью" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">П-образная</h3>
@@ -542,7 +542,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-4" name="quostion-2-1" class="checkbox" value="С островком">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-4.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки кухни Г-образной формы с островом посередине" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">С островком</h3>
@@ -667,7 +667,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-1" name="quostion-4-1" class="checkbox" value="Современный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-1.jpg" style="width: 100%;">
+										<img alt="Кухня с островом, тёмной каменной столешницей, серо-бежевыми фасадами и тремя подвесными светильниками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Современный</h3>
@@ -677,7 +677,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-2" name="quostion-4-1" class="checkbox" value="Классический">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-2.jpg" style="width: 100%;">
+										<img alt="Классическая кухня в светлых кремовых тонах с резными фасадами, островом и тёмной столешницей" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Классический</h3>
@@ -687,7 +687,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-3" name="quostion-4-1" class="checkbox" value="Лофт">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-3.jpg" style="width: 100%;">
+										<img alt="Кухня в стиле лофт с фасадами под тёмное дерево, кирпичной стеной и двумя встроенными духовыми шкафами" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Лофт</h3>
@@ -697,7 +697,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-4" name="quostion-4-1" class="checkbox" value="Пока не знаю, нужна консультация">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-4.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю, нужна консультация</h3>
@@ -720,7 +720,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-1" name="quostion-5-1" class="checkbox" value="ЛДСП/ЛМДФ">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-1.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с классическими фасадами цвета орех, встроенным духовым шкафом и подсветкой фартука" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">ЛДСП/ЛМДФ</h3>
@@ -730,7 +730,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-2" name="quostion-5-1" class="checkbox" value="Пленка">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-2.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с полосатыми фасадами под зебрано, тёмным фартуком и встроенным духовым шкафом" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пленка</h3>
@@ -740,7 +740,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-3" name="quostion-5-1" class="checkbox" value="Эмаль">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-3.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с бежевыми глянцевыми фасадами, тёмной столешницей и встроенной техникой в колонне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Эмаль</h3>
@@ -750,7 +750,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-4" name="quostion-5-1" class="checkbox" value="Пластик">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-4.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с чёрными глянцевыми нижними и красными верхними фасадами в алюминиевых рамках" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пластик</h3>
@@ -760,7 +760,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-5" name="quostion-5-1" class="checkbox" value="Массив">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-5.jpg" style="width: 100%;">
+										<img alt="Угловая кухня из массива дерева с классическими фасадами, витринами и светлой столешницей" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Массив</h3>
@@ -770,7 +770,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-6" name="quostion-5-1" class="checkbox" value="Пока не знаю, нужна консультация">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-6.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю, нужна консультация</h3>
@@ -793,7 +793,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-1" name="quostion-6-1" class="checkbox" value="Скидка 10%">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-1.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с бордовыми глянцевыми нижними фасадами, белыми верхними и угловыми открытыми полками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 10%</h3>
@@ -803,7 +803,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-2" name="quostion-6-1" class="checkbox" value="Беспроцентная рассрочка на 6 месяцев">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-2.jpg" style="width: 100%;">
+										<img alt="Баннер Рассрочка 0 на фоне кухонного гарнитура с серыми фасадами и открытыми полками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Беспроцентная рассрочка на 6 месяцев</h3>
@@ -813,7 +813,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-3" name="quostion-6-1" class="checkbox" value="Скидка 15% на заказ шкафа в теченее года">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с чёрными стёклами и вставками под дерево, четыре двери, вид по центру" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 15% на заказ шкафа в теченее года</h3>
@@ -823,7 +823,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-4" name="quostion-6-1" class="checkbox" value="С островком">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с чёрными стёклами и вставками под дерево, четыре двери, вид по центру" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3>Пластик</h3>
@@ -892,7 +892,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-1" name="quostion-2-2" class="checkbox" value="Корпусный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-1.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с бежевыми матовыми и зеркальными бронзовыми вставками в светлой спальне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Корпусный</h3>
@@ -902,7 +902,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-2" name="quostion-2-2" class="checkbox" value="Встроенный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-2.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе на всю стену с тёмными стёклами и вставками под полосатое дерево, четыре двери" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Встроенный</h3>
@@ -912,7 +912,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-3" name="quostion-2-2" class="checkbox" value="Угловой">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-3.jpg" style="width: 100%;">
+										<img alt="Угловой шкаф с тёмными раздвижными дверями и открытыми угловыми полками по бокам" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Угловой</h3>
@@ -922,7 +922,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-4" name="quostion-2-2" class="checkbox" value="Радиусный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-4.jpg" style="width: 100%;">
+										<img alt="Радиусный шкаф-купе с изогнутыми дверями и горизонтальными полосами в прихожей" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Радиусный</h3>
@@ -932,7 +932,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-5" name="quostion-2-2" class="checkbox" value="Гардеробный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-5.jpg" style="width: 100%;">
+										<img alt="Угловая гардеробная с открытыми полками, штангами для одежды и выдвижными ящиками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Гардеробный</h3>
@@ -942,7 +942,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-6" name="quostion-2-2" class="checkbox" value="Пока не знаю">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-6.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю</h3>
@@ -964,7 +964,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-1" name="quostion-3-2" class="checkbox" value="ЛДСП">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-1.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с тремя светлыми дверями под выбеленное дерево в интерьере с тёмной стеной" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">ЛДСП</h3>
@@ -974,7 +974,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-2" name="quostion-3-2" class="checkbox" value="Пескоструй">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-2.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе на всю стену с зеркальными дверями и матовым цветочным узором пескоструя в спальне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пескоструй</h3>
@@ -984,7 +984,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-3" name="quostion-3-2" class="checkbox" value="Зеркало">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-3.jpg" style="width: 100%;">
+										<img alt="Зеркальный шкаф-купе во всю стену с тёмным зеркалом, отражающим гостиную" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Зеркало</h3>
@@ -994,7 +994,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-4" name="quostion-3-2" class="checkbox" value="Фотопечать">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с фотопечатью Парижа и Эйфелевой башни на дверях и открытыми угловыми полками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Фотопечать</h3>
@@ -1004,7 +1004,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-5" name="quostion-3-2" class="checkbox" value="Комбинированный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-5.jpg" style="width: 100%;">
+										<img alt="Белый шкаф-купе с зеркальными вставками и горизонтальными профилями в светлой комнате" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Комбинированный</h3>
@@ -1014,7 +1014,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-6" name="quostion-3-2" class="checkbox" value="Пока не знаю">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-6.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю, нужна консультация</h3>
@@ -1148,7 +1148,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-1" name="quostion-5-2" class="checkbox" value="1 дверь">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-1.jpg" style="width: 100%;">
+										<img alt="Двухдверный шкаф-пенал цвета венге с двумя выдвижными ящиками внизу у светлой стены" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">1 дверь</h3>
@@ -1158,7 +1158,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-2" name="quostion-5-2" class="checkbox" value="2 двери">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-2.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с двумя дверями в чёрной раме со вставками из бежевой ткани и зеркальными секциями" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">2 двери</h3>
@@ -1168,7 +1168,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-3" name="quostion-5-2" class="checkbox" value="3 двери">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-3.jpg" style="width: 100%;">
+										<img alt="Трёхдверный шкаф-купе под светлое дерево, вид сбоку в интерьере с тёмной панелью" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">3 двери</h3>
@@ -1178,7 +1178,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-4" name="quostion-5-2" class="checkbox" value="4 двери">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с четырьмя дверями, чёрными стёклами и вставками под полосатое дерево, широкий ракурс" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">4 двери</h3>
@@ -1188,7 +1188,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-5" name="quostion-5-2" class="checkbox" value="5 дверей">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-5.jpg" style="width: 100%;">
+										<img alt="Распашной шкаф для спальни с белыми глянцевыми дверями, зеркалом и комодом в центре" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">5 дверей</h3>
@@ -1198,7 +1198,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-6" name="quostion-5-2" class="checkbox" value="Более 5 дверей">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-6.jpg" style="width: 100%;">
+										<img alt="Распашной шкаф для спальни с тёмными зеркальными дверями и фасадами под дерево с рисунком" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Более 5 дверей</h3>
@@ -1220,7 +1220,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-1" name="quostion-6-2" class="checkbox" value="Скидка 15%">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-1.jpg" style="width: 100%;">
+										<img alt="Баннер Скидка 15 процентов на распашной шкаф со светлыми и зеркальными фасадами" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 15%</h3>
@@ -1230,7 +1230,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-2" name="quostion-6-2" class="checkbox" value="Беспроцентная рассрочка на 6 месяцев">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-2.jpg" style="width: 100%;">
+										<img alt="Баннер Рассрочка на 6 месяцев под 0 процентов на шкаф-купе с чёрной рамой и зеркальными вставками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Беспроцентная рассрочка на 6 месяцев</h3>
@@ -1240,7 +1240,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-3" name="quostion-6-2" class="checkbox" value="Бесплатная доставка и установка">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-3.jpg" style="width: 100%;">
+										<img alt="Баннер Доставка и установка бесплатно: мастера собирают шкаф в комнате" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Бесплатная доставка и установка</h3>
@@ -1250,7 +1250,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-4" name="quostion-6-2" class="checkbox" value="Скидка 10% на заказ кухни в теченее года">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-4.jpg" style="width: 100%;">
+										<img alt="Баннер Скидка 10 процентов на заказ кухни, кухня с фасадами под тёмное дерево и обеденным столом" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 10% на заказ кухни в теченее года</h3>
@@ -1316,7 +1316,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-1-1" name="quostion-1" class="checkbox" value="Кухня">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/1-1.jpg" style="width: 100%;">
+										<img alt="Прямая кухня с белыми глянцевыми нижними ящиками и верхними шкафами под светлое дерево" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Кухня</h3>
@@ -1326,7 +1326,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-1-2" name="quostion-1" class="checkbox" value="Шкаф или гардеробная">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/1-2.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с чёрными стёклами и вставками под дерево в тёмном профиле в интерьере" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Шкаф или гардеробная</h3>
@@ -1336,7 +1336,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-1-3" name="quostion-1" class="checkbox" value="Другая корпусная мебель">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/1-3.jpg" style="width: 100%;">
+										<img alt="Стенка в гостиную с белыми глянцевыми фасадами, стеклянными витринами с подсветкой и тумбой под ТВ" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/1-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Другая корпусная мебель</h3>
@@ -1360,7 +1360,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-1" name="quostion-2-1" class="checkbox" value="Прямая">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-1.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки прямой кухни с мойкой и варочной панелью в один ряд вдоль стены" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Прямая</h3>
@@ -1370,7 +1370,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-2" name="quostion-2-1" class="checkbox" value="Угловая">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-2.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки угловой кухни с закруглённым углом, мойкой и варочной панелью" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Угловая</h3>
@@ -1380,7 +1380,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-3" name="quostion-2-1" class="checkbox" value="П-образная">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-3.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки П-образной кухни с мойкой и варочной панелью" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">П-образная</h3>
@@ -1390,7 +1390,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-1-4" name="quostion-2-1" class="checkbox" value="С островком">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-4.jpg" style="width: 100%;">
+										<img alt="Эскиз планировки кухни Г-образной формы с островом посередине" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">С островком</h3>
@@ -1515,7 +1515,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-1" name="quostion-4-1" class="checkbox" value="Современный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-1.jpg" style="width: 100%;">
+										<img alt="Кухня с островом, тёмной каменной столешницей, серо-бежевыми фасадами и тремя подвесными светильниками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Современный</h3>
@@ -1525,7 +1525,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-2" name="quostion-4-1" class="checkbox" value="Классический">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-2.jpg" style="width: 100%;">
+										<img alt="Классическая кухня в светлых кремовых тонах с резными фасадами, островом и тёмной столешницей" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Классический</h3>
@@ -1535,7 +1535,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-3" name="quostion-4-1" class="checkbox" value="Лофт">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-3.jpg" style="width: 100%;">
+										<img alt="Кухня в стиле лофт с фасадами под тёмное дерево, кирпичной стеной и двумя встроенными духовыми шкафами" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Лофт</h3>
@@ -1545,7 +1545,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-4-1-4" name="quostion-4-1" class="checkbox" value="Пока не знаю, нужна консультация">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-4.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/4-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю, нужна консультация</h3>
@@ -1568,7 +1568,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-1" name="quostion-5-1" class="checkbox" value="ЛДСП/ЛМДФ">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-1.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с классическими фасадами цвета орех, встроенным духовым шкафом и подсветкой фартука" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">ЛДСП/ЛМДФ</h3>
@@ -1578,7 +1578,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-2" name="quostion-5-1" class="checkbox" value="Пленка">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-2.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с полосатыми фасадами под зебрано, тёмным фартуком и встроенным духовым шкафом" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пленка</h3>
@@ -1588,7 +1588,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-3" name="quostion-5-1" class="checkbox" value="Эмаль">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-3.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с бежевыми глянцевыми фасадами, тёмной столешницей и встроенной техникой в колонне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Эмаль</h3>
@@ -1598,7 +1598,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-4" name="quostion-5-1" class="checkbox" value="Пластик">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-4.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с чёрными глянцевыми нижними и красными верхними фасадами в алюминиевых рамках" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пластик</h3>
@@ -1608,7 +1608,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-5" name="quostion-5-1" class="checkbox" value="Массив">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-5.jpg" style="width: 100%;">
+										<img alt="Угловая кухня из массива дерева с классическими фасадами, витринами и светлой столешницей" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Массив</h3>
@@ -1618,7 +1618,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-1-6" name="quostion-5-1" class="checkbox" value="Пока не знаю, нужна консультация">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-6.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-1-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю, нужна консультация</h3>
@@ -1641,7 +1641,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-1" name="quostion-6-1" class="checkbox" value="Скидка 10%">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-1.jpg" style="width: 100%;">
+										<img alt="Угловая кухня с бордовыми глянцевыми нижними фасадами, белыми верхними и угловыми открытыми полками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 10%</h3>
@@ -1651,7 +1651,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-2" name="quostion-6-1" class="checkbox" value="Беспроцентная рассрочка на 6 месяцев">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-2.jpg" style="width: 100%;">
+										<img alt="Баннер Рассрочка 0 на фоне кухонного гарнитура с серыми фасадами и открытыми полками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Беспроцентная рассрочка на 6 месяцев</h3>
@@ -1661,7 +1661,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-3" name="quostion-6-1" class="checkbox" value="Скидка 15% на заказ шкафа в теченее года">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с чёрными стёклами и вставками под дерево, четыре двери, вид по центру" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 15% на заказ шкафа в теченее года</h3>
@@ -1671,7 +1671,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-1-4" name="quostion-6-1" class="checkbox" value="С островком">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с чёрными стёклами и вставками под дерево, четыре двери, вид по центру" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-1-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3>Пластик</h3>
@@ -1735,7 +1735,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-1" name="quostion-2-2" class="checkbox" value="Корпусный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-1.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с бежевыми матовыми и зеркальными бронзовыми вставками в светлой спальне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Корпусный</h3>
@@ -1745,7 +1745,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-2" name="quostion-2-2" class="checkbox" value="Встроенный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-2.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе на всю стену с тёмными стёклами и вставками под полосатое дерево, четыре двери" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Встроенный</h3>
@@ -1755,7 +1755,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-3" name="quostion-2-2" class="checkbox" value="Угловой">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-3.jpg" style="width: 100%;">
+										<img alt="Угловой шкаф с тёмными раздвижными дверями и открытыми угловыми полками по бокам" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Угловой</h3>
@@ -1765,7 +1765,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-4" name="quostion-2-2" class="checkbox" value="Радиусный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-4.jpg" style="width: 100%;">
+										<img alt="Радиусный шкаф-купе с изогнутыми дверями и горизонтальными полосами в прихожей" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Радиусный</h3>
@@ -1775,7 +1775,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-5" name="quostion-2-2" class="checkbox" value="Гардеробный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-5.jpg" style="width: 100%;">
+										<img alt="Угловая гардеробная с открытыми полками, штангами для одежды и выдвижными ящиками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Гардеробный</h3>
@@ -1785,7 +1785,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-2-2-6" name="quostion-2-2" class="checkbox" value="Пока не знаю">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-6.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/2-2-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю</h3>
@@ -1807,7 +1807,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-1" name="quostion-3-2" class="checkbox" value="ЛДСП">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-1.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с тремя светлыми дверями под выбеленное дерево в интерьере с тёмной стеной" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">ЛДСП</h3>
@@ -1817,7 +1817,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-2" name="quostion-3-2" class="checkbox" value="Пескоструй">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-2.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе на всю стену с зеркальными дверями и матовым цветочным узором пескоструя в спальне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пескоструй</h3>
@@ -1827,7 +1827,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-3" name="quostion-3-2" class="checkbox" value="Зеркало">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-3.jpg" style="width: 100%;">
+										<img alt="Зеркальный шкаф-купе во всю стену с тёмным зеркалом, отражающим гостиную" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Зеркало</h3>
@@ -1837,7 +1837,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-4" name="quostion-3-2" class="checkbox" value="Фотопечать">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с фотопечатью Парижа и Эйфелевой башни на дверях и открытыми угловыми полками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Фотопечать</h3>
@@ -1847,7 +1847,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-5" name="quostion-3-2" class="checkbox" value="Комбинированный">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-5.jpg" style="width: 100%;">
+										<img alt="Белый шкаф-купе с зеркальными вставками и горизонтальными профилями в светлой комнате" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Комбинированный</h3>
@@ -1857,7 +1857,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-3-2-6" name="quostion-3-2" class="checkbox" value="Пока не знаю">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-6.jpg" style="width: 100%;">
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/3-2-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Пока не знаю, нужна консультация</h3>
@@ -1991,7 +1991,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-1" name="quostion-5-2" class="checkbox" value="1 дверь">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-1.jpg" style="width: 100%;">
+										<img alt="Двухдверный шкаф-пенал цвета венге с двумя выдвижными ящиками внизу у светлой стены" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">1 дверь</h3>
@@ -2001,7 +2001,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-2" name="quostion-5-2" class="checkbox" value="2 двери">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-2.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с двумя дверями в чёрной раме со вставками из бежевой ткани и зеркальными секциями" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">2 двери</h3>
@@ -2011,7 +2011,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-3" name="quostion-5-2" class="checkbox" value="3 двери">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-3.jpg" style="width: 100%;">
+										<img alt="Трёхдверный шкаф-купе под светлое дерево, вид сбоку в интерьере с тёмной панелью" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">3 двери</h3>
@@ -2021,7 +2021,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-4" name="quostion-5-2" class="checkbox" value="4 двери">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-4.jpg" style="width: 100%;">
+										<img alt="Шкаф-купе с четырьмя дверями, чёрными стёклами и вставками под полосатое дерево, широкий ракурс" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">4 двери</h3>
@@ -2031,7 +2031,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-5" name="quostion-5-2" class="checkbox" value="5 дверей">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-5.jpg" style="width: 100%;">
+										<img alt="Распашной шкаф для спальни с белыми глянцевыми дверями, зеркалом и комодом в центре" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-5.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">5 дверей</h3>
@@ -2041,7 +2041,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-5-2-6" name="quostion-5-2" class="checkbox" value="Более 5 дверей">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-6.jpg" style="width: 100%;">
+										<img alt="Распашной шкаф для спальни с тёмными зеркальными дверями и фасадами под дерево с рисунком" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/5-2-6.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Более 5 дверей</h3>
@@ -2063,7 +2063,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-1" name="quostion-6-2" class="checkbox" value="Скидка 15%">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-1.jpg" style="width: 100%;">
+										<img alt="Баннер Скидка 15 процентов на распашной шкаф со светлыми и зеркальными фасадами" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-1.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 15%</h3>
@@ -2073,7 +2073,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-2" name="quostion-6-2" class="checkbox" value="Беспроцентная рассрочка на 6 месяцев">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-2.jpg" style="width: 100%;">
+										<img alt="Баннер Рассрочка на 6 месяцев под 0 процентов на шкаф-купе с чёрной рамой и зеркальными вставками" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-2.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Беспроцентная рассрочка на 6 месяцев</h3>
@@ -2083,7 +2083,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-3" name="quostion-6-2" class="checkbox" value="Бесплатная доставка и установка">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-3.jpg" style="width: 100%;">
+										<img alt="Баннер Доставка и установка бесплатно: мастера собирают шкаф в комнате" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-3.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Бесплатная доставка и установка</h3>
@@ -2093,7 +2093,7 @@ do_action( 'woocommerce_before_main_content' );
 									<input type="radio" id="answer-6-2-4" name="quostion-6-2" class="checkbox" value="Скидка 10% на заказ кухни в теченее года">
 									<div class="option_inner">
 										<div class="shadow-wrapper"><div class="shadow-wrapper-decoration"></div></div>
-										<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-4.jpg" style="width: 100%;">
+										<img alt="Баннер Скидка 10 процентов на заказ кухни, кухня с фасадами под тёмное дерево и обеденным столом" src="<?php echo get_stylesheet_directory_uri(); ?>/img/quiz/6-2-4.jpg" style="width: 100%;">
 									</div>
 								</label>
 								<h3 class="mb-3 mb-md-0">Скидка 10% на заказ кухни в теченее года</h3>

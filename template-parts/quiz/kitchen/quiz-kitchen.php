@@ -32,7 +32,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/2-kitchen-1.webp" style="width:100%" />
+										<img alt="Кухня с серыми матовыми фасадами без ручек, чёрной вытяжкой и открытыми полками у окна" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/2-kitchen-1.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Прямая</h6>
@@ -44,7 +44,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/2-kitchen-2.webp" style="width:100%" />
+										<img alt="П-образная кухня с бежевыми фасадами без ручек и обеденным столом в небольшой комнате" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/2-kitchen-2.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Угловая</h6>
@@ -56,7 +56,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/2-kitchen-3.webp" style="width:100%" />
+										<img alt="Узкая кухня-коридор со светлыми фасадами, верхними шкафами под дерево и встроенной техникой" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/2-kitchen-3.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">П-образная</h6>
@@ -97,7 +97,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/3-kitchen-1.webp" style="width:100%" />
+										<img alt="Кухня с белым островом, барными стульями и открытыми деревянными полками" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/3-kitchen-1.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Барная стойка</h6>
@@ -109,7 +109,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/3-kitchen-2.webp" style="width:100%" />
+										<img alt="Кухня-остров с белыми фасадами, деревянной столешницей и подсветкой фартука" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/3-kitchen-2.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Островок</h6>
@@ -121,7 +121,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/3-kitchen-3.webp" style="width:100%" />
+										<img alt="Светлая угловая кухня с верхними шкафами под дерево и обеденной группой из дерева" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/3-kitchen-3.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Высота до потолка</h6>
@@ -197,7 +197,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-1.webp" style="width:100%" />
+										<img alt="Кухня с тёмно-серыми фасадами и подсветкой столешницы, на переднем плане чашка на тарелке" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-1.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Современный</h6>
@@ -209,7 +209,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-2.webp" style="width:100%" />
+										<img alt="Угловая белая кухня в классическом стиле со стеклянными витринами, деревянной столешницей и духовкой" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-2.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Классический</h6>
@@ -221,7 +221,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-3.webp" style="width:100%" />
+										<img alt="Тёмная кухня с матовыми фасадами, фартуком под дерево и подвесными лампами над барным столом" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-3.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Лофт</h6>
@@ -233,7 +233,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-4.webp" style="width:100%" />
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/5-kitchen-4.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Пока не знаю<br />(нужна консультация)</h6>
@@ -274,7 +274,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-1.webp" style="width:100%" />
+										<img alt="Образец декора фасада под тёплое натуральное дерево с выраженной текстурой" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-1.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">ЛДСП</h6>
@@ -286,7 +286,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-2.webp" style="width:100%" />
+										<img alt="Образец декора фасада под светлый дуб с ровным вертикальным рисунком" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-2.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">МДФ</h6>
@@ -298,7 +298,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-3.webp" style="width:100%" />
+										<img alt="Образец матового фасада бежевого цвета без рисунка" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-3.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Эмаль</h6>
@@ -310,7 +310,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-4.webp" style="width:100%" />
+										<img alt="Образец шпона дуба для фасадов с тёплым золотистым рисунком древесины" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-4.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Шпон</h6>
@@ -322,7 +322,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-5.webp" style="width:100%" />
+										<img alt="Образец матового серого покрытия фасада с мелкой фактурой" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-5.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Пластик</h6>
@@ -334,7 +334,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-6.webp" style="width:100%" />
+										<img alt="Образец декора под серо-коричневое дерево с горизонтальной фактурой" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-6.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">AGT</h6>
@@ -346,7 +346,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-7.webp" style="width:100%" />
+										<img alt="Образец фасада из тёмного вишнёвого дерева с классической рамочной фрезеровкой" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-7.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Массив</h6>
@@ -358,7 +358,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-8.webp" style="width:100%" />
+										<img alt="Вариант ответа в квизе: пока не знаю, нужна консультация по кухне" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/6-kitchen-8.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Пока не знаю<br />(нужна консультация)</h6>
@@ -492,7 +492,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/7-kitchen-1.webp" style="width:100%" />
+										<img alt="Серая кухня с матовыми фасадами без ручек и подсветкой, вид вдоль рабочей зоны у окна" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/7-kitchen-1.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Дополнительная скидка 10%</h6>
@@ -504,7 +504,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/7-kitchen-2.webp" style="width:100%" />
+										<img alt="Кухня с тёмными фасадами, фартуком под дерево и подвесными лампами над обеденным столом" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/7-kitchen-2.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Беспроцентная рассрочка на 6 месяцев</h6>
@@ -516,7 +516,7 @@
 										<div class="shadow-wrapper">
 											<div class="shadow-wrapper-decoration"></div>
 										</div>
-										<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/7-kitchen-3.webp" style="width:100%" />
+										<img alt="Шкаф в спальне с фасадами под светлое дерево, чёрными ручками и подсвеченными открытыми полками" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/7-kitchen-3.webp" style="width:100%" />
 									</div>
 								</label>
 								<h6 class="quiz-section-h3 mb-4">Скидка 15% на заказ шкафа в течении года</h6>
@@ -704,7 +704,7 @@
 							<span class="quiz-section-h3-subtitle">Отвечу на все вопросы</span>
 						</div>
 						<div class="img-fluid mb-2 w-100 img-director mt-3">
-							<img loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/director-img.jpg" />
+							<img alt="Директор производства мебели Декор-Север в рабочей рубашке в цеху" loading="lazy" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/img/director-img.jpg" />
 						</div>
 						<div class="job">
 							<h5 class="quiz-section-h3 quiz-section-h3-title">Евгений</h5>

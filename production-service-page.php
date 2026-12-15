@@ -319,7 +319,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-1.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-1.jpg" class="img-fluid" alt="Синяя кухня в классическом стиле с винной нишей, стеклянными витринами и островом со столешницей" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -333,7 +333,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-2.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-2.jpg" class="img-fluid" alt="Шкаф-купе с белыми глянцевыми вставками и вставками под дерево в чёрном профиле в интерьере" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -347,7 +347,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-3.jpg" class="img-fluid" alt="" decoding="async" fetchpriority="high" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-3.jpg" class="img-fluid" alt="Встроенный белый распашной шкаф до потолка с антресолью и металлическими ручками в комнате" decoding="async" fetchpriority="high" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -361,7 +361,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-4.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/facades-card-4.jpg" class="img-fluid" alt="Бирюзовый комод с девятью ящиками и латунными ручками у кирпичной стены, вид крупнее" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -383,7 +383,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-1.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-1.jpg" class="img-fluid" alt="Мебельная плита с фрезерованными пазами и белым покрытием, крупно срез материала" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -397,7 +397,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-2.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-2.jpg" class="img-fluid" alt="Фасады из шпона орех с прорезными вентиляционными пазами, крупный план текстуры" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -411,7 +411,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-3.jpg" class="img-fluid" alt="" decoding="async" fetchpriority="high" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-3.jpg" class="img-fluid" alt="Фасады из шпона с рисунком ёлочкой и рамочной фрезеровкой, крупный план" decoding="async" fetchpriority="high" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -425,7 +425,7 @@
 			<div class="col-md-3 mb-3">
 				<a href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-4.jpg" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/facades/materials-card-4.jpg" class="img-fluid" alt="Фасады под дерево с выдвинутым ящиком без ручек, крупный план стыка" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -455,82 +455,82 @@
 				<div class="carousel-item active">
 					<div class="row">
 						<div class="col-6 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" alt="..." style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" alt="Белые рамочные фасады с декоративной патиной и орнаментом на просушке после покраски" style="border-radius: 10px;">
 						</div>
 						<div class="col-6 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" alt="..." style="border-radius: 10px;">
-						</div>
-					</div>
-				</div>
-				<div class="carousel-item">
-					<div class="row">
-						<div class="col-6 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-1.webp" alt="Мебельные фасады — работа 1" style="border-radius: 10px;">
-						</div>
-						<div class="col-6 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-2.webp" alt="Мебельные фасады — работа 2" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" alt="Кухонные фасады из МДФ с фигурной фрезеровкой и патиной, крупный план с фарфоровой ручкой" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-6 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-3.webp" alt="Мебельные фасады — работа 3" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-1.webp" alt="Низкая тумба-витрина с раздвижными стеклянными дверями в коричневой раме на заказ" style="border-radius: 10px;">
 						</div>
 						<div class="col-6 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-4.webp" alt="Мебельные фасады — работа 4" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-2.webp" alt="Антресольные шкафы под потолком с фасадами из шпона дуба и реечной декоративной вставкой" style="border-radius: 10px;">
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="row">
+						<div class="col-6 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-3.webp" alt="Ресепшен-стойка бирюзового цвета с объёмным логотипом Midland Plaza, изготовлена на заказ" style="border-radius: 10px;">
+						</div>
+						<div class="col-6 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-4.webp" alt="Две серо-голубые прикроватные тумбы с ребристыми фасадами, ящиками и золотистыми ножками" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-5.webp" alt="Мебельные фасады — работа 5" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-5.webp" alt="Белый четырёхстворчатый распашной шкаф с рамочными фасадами во всю стену" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-6.webp" alt="Мебельные фасады — работа 6" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-6.webp" alt="Распашной шкаф с серо-бежевыми матовыми фасадами и длинными чёрными ручками в прихожей" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-7.webp" alt="Мебельные фасады — работа 7" style="border-radius: 10px;">
-						</div>
-					</div>
-				</div>
-				<div class="carousel-item">
-					<div class="row">
-						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-8.webp" alt="Мебельные фасады — работа 8" style="border-radius: 10px;">
-						</div>
-						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-9.webp" alt="Мебельные фасады — работа 9" style="border-radius: 10px;">
-						</div>
-						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-10.webp" alt="Мебельные фасады — работа 10" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-7.webp" alt="Белый шкаф до потолка с зеркальной дверью, круглыми золотистыми ручками и ящиками внизу" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-11.webp" alt="Мебельные фасады — работа 11" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-8.webp" alt="Белый шкаф-витрина со стеклянными фасадами в мелкую расстекловку и глухими нижними дверцами" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-12.webp" alt="Мебельные фасады — работа 12" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-9.webp" alt="Подвесная тумба с раковиной и пенал с ребристыми фасадами в ванной комнате с зеркалом-подсветкой" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-13.webp" alt="Мебельные фасады — работа 13" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-10.webp" alt="Высокий шкаф с фасадами под дерево без ручек рядом с белым жалюзийным шкафом в прихожей" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
 				<div class="carousel-item">
 					<div class="row">
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-14.webp" alt="Мебельные фасады — работа 14" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-11.webp" alt="Распашной шкаф до потолка с тёмно-синими жалюзийными фасадами в спальне" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-15.webp" alt="Мебельные фасады — работа 15" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-12.webp" alt="Распашной шкаф до потолка с матовыми оливково-зелёными фасадами и скрытыми ручками" style="border-radius: 10px;">
 						</div>
 						<div class="col-4 position-relative">
-							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-16.webp" alt="Мебельные фасады — работа 16" style="border-radius: 10px;">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-13.webp" alt="Высокий встроенный шкаф с фасадами под массив дерева и чёрными ручками-профилем в гостиной" style="border-radius: 10px;">
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="row">
+						<div class="col-4 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-14.webp" alt="Прямая кухня с верхними фасадами под дерево, белым низом, мраморным фартуком и подвесными светильниками" style="border-radius: 10px;">
+						</div>
+						<div class="col-4 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-15.webp" alt="Кухня в классическом стиле с серыми фрезерованными фасадами, витринами и белым фартуком ёлочкой" style="border-radius: 10px;">
+						</div>
+						<div class="col-4 position-relative">
+							<img class="d-block w-100 slider" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-16.webp" alt="Кухня с ярко-синими матовыми верхними фасадами и белыми нижними, варочная панель и мойка у стены" style="border-radius: 10px;">
 						</div>
 					</div>
 				</div>
@@ -550,58 +550,58 @@
 		<div id="carouselExampleMb" class="carousel slide Mb"><!-- data-bs-ride="carousel" -->
 			<div class="carousel-inner">
 				<div class="carousel-item active">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" alt="Slide 1" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide1.webp" alt="Белые рамочные фасады с декоративной патиной и орнаментом на просушке после покраски" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" alt="Slide 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/painting-portfolio/slide2.webp" alt="Кухонные фасады из МДФ с фигурной фрезеровкой и патиной, крупный план с фарфоровой ручкой" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-1.webp" alt="Мебельные фасады — работа 1" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-1.webp" alt="Низкая тумба-витрина с раздвижными стеклянными дверями в коричневой раме на заказ" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-2.webp" alt="Мебельные фасады — работа 2" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-2.webp" alt="Антресольные шкафы под потолком с фасадами из шпона дуба и реечной декоративной вставкой" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-3.webp" alt="Мебельные фасады — работа 3" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-3.webp" alt="Ресепшен-стойка бирюзового цвета с объёмным логотипом Midland Plaza, изготовлена на заказ" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-4.webp" alt="Мебельные фасады — работа 4" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-4.webp" alt="Две серо-голубые прикроватные тумбы с ребристыми фасадами, ящиками и золотистыми ножками" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-5.webp" alt="Мебельные фасады — работа 5" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-5.webp" alt="Белый четырёхстворчатый распашной шкаф с рамочными фасадами во всю стену" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-6.webp" alt="Мебельные фасады — работа 6" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-6.webp" alt="Распашной шкаф с серо-бежевыми матовыми фасадами и длинными чёрными ручками в прихожей" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-7.webp" alt="Мебельные фасады — работа 7" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-7.webp" alt="Белый шкаф до потолка с зеркальной дверью, круглыми золотистыми ручками и ящиками внизу" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-8.webp" alt="Мебельные фасады — работа 8" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-8.webp" alt="Белый шкаф-витрина со стеклянными фасадами в мелкую расстекловку и глухими нижними дверцами" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-9.webp" alt="Мебельные фасады — работа 9" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-9.webp" alt="Подвесная тумба с раковиной и пенал с ребристыми фасадами в ванной комнате с зеркалом-подсветкой" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-10.webp" alt="Мебельные фасады — работа 10" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-10.webp" alt="Высокий шкаф с фасадами под дерево без ручек рядом с белым жалюзийным шкафом в прихожей" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-11.webp" alt="Мебельные фасады — работа 11" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-11.webp" alt="Распашной шкаф до потолка с тёмно-синими жалюзийными фасадами в спальне" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-12.webp" alt="Мебельные фасады — работа 12" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-12.webp" alt="Распашной шкаф до потолка с матовыми оливково-зелёными фасадами и скрытыми ручками" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-13.webp" alt="Мебельные фасады — работа 13" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-13.webp" alt="Высокий встроенный шкаф с фасадами под массив дерева и чёрными ручками-профилем в гостиной" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-14.webp" alt="Мебельные фасады — работа 14" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-14.webp" alt="Прямая кухня с верхними фасадами под дерево, белым низом, мраморным фартуком и подвесными светильниками" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-15.webp" alt="Мебельные фасады — работа 15" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-15.webp" alt="Кухня в классическом стиле с серыми фрезерованными фасадами, витринами и белым фартуком ёлочкой" style="border-radius: 10px;">
 				</div>
 				<div class="carousel-item">
-					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-16.webp" alt="Мебельные фасады — работа 16" style="border-radius: 10px;">
+					<img class="slider d-block w-100" src="<?php echo get_stylesheet_directory_uri(); ?>/img/facade-portfolio/facade-portfolio-img-16.webp" alt="Кухня с ярко-синими матовыми верхними фасадами и белыми нижними, варочная панель и мойка у стены" style="border-radius: 10px;">
 				</div>
 			</div>
 			<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleMb" data-bs-slide="prev">
@@ -683,7 +683,7 @@
 	<div class="container">
 		<div class="row justify-content-between">
 			<div class="col-12 col-lg-6 order-2 order-lg-first text-center">
-				<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
+				<img alt="Светлая кухня-столовая с белым низом, верхними шкафами цвета капучино и подсветкой рабочей зоны" src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
 			</div>
 			<div class="col-12 col-lg-5 offset-lg-1 order-1 order-lg-last mb-5 mb-lg-0 about" style="padding-left: 24px;">
 				<h2 class="mb-3">О нас</h2>

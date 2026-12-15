@@ -249,7 +249,7 @@
 			<div class="col-md-6 mb-4 pb-md-3">
 				<a href="/cutting/">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-1.webp" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-1.webp" class="img-fluid" alt="Распил ЛДСП дисковой пилой на производстве мебели, крупно срез плиты" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -278,7 +278,7 @@
 			<div class="col-md-6 mb-4 pb-md-3">
 				<a href="/painting/">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-2.webp" class="img-fluid" alt="" decoding="async" fetchpriority="high" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-2.webp" class="img-fluid" alt="Покраска фасада краскопультом, рядом готовые тёмно-зелёные фасады кухни с латунными ручками" decoding="async" fetchpriority="high" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -293,7 +293,7 @@
 			<div class="col-md-6 mb-4">
 				<a href="/facades-for-furniture/">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-3.webp" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-3.webp" class="img-fluid" alt="Образцы фасадов и материалов для кухни на заказ: шпон дуба, эмаль, плёнка, камень и ручки" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -308,7 +308,7 @@
 			<div class="col-md-6 mb-4">
 				<a href="/kuhni-na-zakaz/">
 					<div class="approximation project-container-2 rounded">
-						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-4.webp" class="img-fluid" alt="" decoding="async" />
+						<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/card-4.webp" class="img-fluid" alt="Угловая кухня с белыми фасадами без ручек, столешницей под дерево и подсветкой рабочей зоны" decoding="async" />
 						<div class="card-wrapper project-container-2-footer">
 							<div class="row">
 								<div class="col-6" style="width: auto;">
@@ -336,7 +336,7 @@
 		</div>
 		<div class="row justify-content-between">
 			<div class="col-12 col-lg-6 order-2 order-lg-first text-center">
-				<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
+				<img alt="Светлая кухня-столовая с белым низом, верхними шкафами цвета капучино и подсветкой рабочей зоны" src="<?php echo get_stylesheet_directory_uri(); ?>/img/single-prod-img.jpg" class="img-fluid">
 			</div>
 			<div class="col-12 col-lg-5 offset-lg-1 order-1 order-lg-last mb-5 mb-lg-0 ps-lg-5 about">
 				<p class="text-start">Основа успеха – более чем 9 летний опыт, с ежегодным повышением квалификации и, гарантированное качество производимых изделий и монтажных работ, а самое главное – это ориентация на потребности заказчиков.</p>
