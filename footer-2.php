@@ -835,8 +835,11 @@
 		<!-- Menu -->
 		<script>prilipalo();</script>
 		
-		<!-- Quiz scripts -->
-		<script src="<?php echo get_stylesheet_directory_uri(); ?>/js/quiz.js"></script>
+		<!-- Quiz scripts: старый квиз есть только в каталоге и категориях (woocommerce/archive-product.php) -->
+		<?php if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) :
+			$dekorsever_quiz_js = file_exists( get_stylesheet_directory() . '/js/quiz.min.js' ) ? 'js/quiz.min.js' : 'js/quiz.js'; ?>
+		<script src="<?php echo esc_url( get_stylesheet_directory_uri() . '/' . $dekorsever_quiz_js . '?ver=' . filemtime( get_stylesheet_directory() . '/' . $dekorsever_quiz_js ) ); ?>"></script>
+		<?php endif; ?>
 		
 		<!-- Telephone number mask -->
 		<script src="<?php echo get_stylesheet_directory_uri(); ?>/js/inputmask.min.js"></script>
