@@ -209,7 +209,7 @@ function dekorsever_schema_graph() {
 		}
 	}
 
-	if ( is_page_template( [ 'production-service-page.php', 'painting.php', 'cutting.php' ] ) ) {
+	if ( is_page_template( [ 'production-service-page.php', 'painting.php', 'cutting.php', 'archive-product-portfolio.php', 'archive-product-portfolio-2.php' ] ) ) {
 		$out[] = dekorsever_schema_service();
 	}
 
