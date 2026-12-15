@@ -59,7 +59,7 @@
 											<div class="carousel-item mb-4 <?php if ( $i == 1 ) echo ' active'; ?>" data-bs-interval="100000">
 												<a onClick="galleryOn('num-<?php echo $i; ?>');">	
 													<!--div class="light" style="position: relative;"-->
-														<img src="<?php echo get_post_meta($post->ID, '_img-'.$i )[0]; ?>" class="shadow rounded" alt="..." loading="lazy">
+														<img src="<?php echo get_post_meta($post->ID, '_img-'.$i )[0]; ?>" class="shadow rounded" alt="<?php echo esc_attr( get_the_title( $post->ID ) ); ?>" loading="lazy">
 														<div class="magnifier" style="position: absolute; background: url(https://gyard.ru/wp-content/themes/houses-construction/images/icons/private-eye-magnifying-glass.png) no-repeat center; top: 0; bottom: 0; left: 0; right: 0;">
 														</div>
 													<!--/div-->
@@ -164,7 +164,7 @@
 						<!--div class="carousel-item <?php if ( $j == 1 ) echo ' active'; ?>">
 							<a href="#" onClick="galleryOn('num-<?php echo $j; ?>');">	
 								<div class="light" style="position: relative;">
-									<img src="<?php echo get_post_meta($post->ID, '_img-'.$j )[0]; ?>" class="d-block w-100" alt="...">
+									<img src="<?php echo get_post_meta($post->ID, '_img-'.$j )[0]; ?>" class="d-block w-100" alt="<?php echo esc_attr( get_the_title( $post->ID ) ); ?>">
 									<div class="magnifier" style="position: absolute; background: url(https://gyard.ru/wp-content/themes/houses-construction/images/icons/private-eye-magnifying-glass.png) no-repeat center; top: 0; bottom: 0; left: 0; right: 0;">
 									</div>
 								</div>

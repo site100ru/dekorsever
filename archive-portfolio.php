@@ -119,7 +119,7 @@
 													<div class="carousel-item <?php if ( $i == 1 ) echo ' active'; ?>" data-bs-interval="999999999">
 														<a onClick="galleryOn('gallery-<?php echo $post->ID; ?>','img-<?php echo $post->ID; ?>-<?php echo $count2; ?>');">	
 															<div class="single-product-img approximation">
-																<img src="<?php echo get_post_meta($post->ID, '_img-'.$i )[0]; ?>" class="shadow rounded" alt="..." loading="lazy">
+																<img src="<?php echo get_post_meta($post->ID, '_img-'.$i )[0]; ?>" class="shadow rounded" alt="<?php echo esc_attr( get_the_title( $post->ID ) ); ?>" loading="lazy">
 																<div class="magnifier"></div>
 															</div>
 														</a>
@@ -270,7 +270,7 @@
 							<div id="img-<?php echo $post->ID; ?>-<?php echo $count2; ?>" class="carousel-item h-100">
 								<div class="row align-items-center h-100">
 									<div class="col text-center">
-										<img src="<?php echo $image; ?>" class="img-fluid" style="max-width: 90vw; max-height: 90vh;" alt="...">
+										<img src="<?php echo $image; ?>" class="img-fluid" style="max-width: 90vw; max-height: 90vh;" alt="<?php echo esc_attr( get_the_title( $post->ID ) ); ?>">
 									</div>
 								</div>
 							</div>
@@ -284,7 +284,7 @@
 								<div id="img-<?php echo $post->ID; ?>-<?php echo $count2; ?>" class="carousel-item h-100 <?php // if ( $i == 1 ) echo ' active'; ?>" data-bs-interval="999999999">
 									<div class="row align-items-center h-100">
 										<div class="col text-center">
-											<img src="<?php echo get_post_meta($post->ID, '_img-'.$i )[0]; ?>" class="img-fluid" style="max-width: 90vw; max-height: 90vh;" alt="...">
+											<img src="<?php echo get_post_meta($post->ID, '_img-'.$i )[0]; ?>" class="img-fluid" style="max-width: 90vw; max-height: 90vh;" alt="<?php echo esc_attr( get_the_title( $post->ID ) ); ?>">
 										</div>
 									</div>
 								</div>

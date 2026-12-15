@@ -578,7 +578,7 @@ function custom_robots_txt($output) {
 
 	$output .= "Allow: */portfolio/\n";
 	
-	$output .= "Sitemap: https://dekorsever.ru/sitemap.xml\n";
+	$output .= "Sitemap: " . home_url( "/wp-sitemap.xml" ) . "\n";
 	return $output;
 }
 /*** END ДЕЛАЕМ ФАЙЛ ROBOTS.TXT ***/
@@ -591,3 +591,6 @@ function custom_robots_txt($output) {
 //     $classes[] = 'b-new-year';
 //     return $classes;
 // }
+
+/*** SEO: canonical, robots, title/description, Schema.org, sitemap, alt, CSS-бандл ***/
+require_once get_stylesheet_directory() . '/inc/seo.php';
