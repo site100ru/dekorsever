@@ -87,6 +87,10 @@ function dekorsever_robots_meta() {
 	if ( function_exists( 'is_cart' ) && ( is_cart() || is_checkout() || is_account_page() ) ) {
 		return 'noindex, nofollow';
 	}
+	// Страницы с фильтрами/сортировкой — дубли основной категории.
+	if ( dekorsever_has_filter_params() ) {
+		return 'noindex, follow';
+	}
 	return '';
 }
 
@@ -560,16 +564,38 @@ add_action( 'template_redirect', function () {
 }, 99 );
 
 /* =========================================================================
- * CSS: theme.css + style.css + quiz.css собраны в css/bundle.min.css
+ * CSS: theme.css + style.css + forms.css собраны в css/bundle.min.css
  * Если файла нет — подключаются исходники.
  * ========================================================================= */
+// Запоминаем файл шаблона, чтобы понять, есть ли на странице квиз.
+add_filter( 'template_include', function ( $template ) {
+	$GLOBALS['dekorsever_template'] = basename( (string) $template );
+	return $template;
+}, 9999 );
+
+/** Есть ли на странице квиз (каталог/категории, главная, «Кухни на заказ»). */
+function dekorsever_has_quiz() {
+	if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) {
+		return true;
+	}
+	$template = isset( $GLOBALS['dekorsever_template'] ) ? $GLOBALS['dekorsever_template'] : '';
+	return in_array( $template, [ 'index.php', 'archive-product.php', 'archive-product-portfolio-2.php', 'taxonomy-product-cat.php', 'taxonomy-product-tag.php' ], true );
+}
+
+/*
+ * Бандл: theme.css + style.css + forms.css. Стили квиза (css/quiz.css -> css/quiz.min.css)
+ * подключаются отдельно и только на страницах с квизом.
+ */
 function dekorsever_theme_css_links() {
 	$dir = get_stylesheet_directory();
 	$uri = get_stylesheet_directory_uri();
 	if ( file_exists( $dir . '/css/bundle.min.css' ) ) {
 		$files = [ 'css/bundle.min.css' ];
 	} else {
-		$files = [ 'css/theme.css', 'style.css', 'css/quiz.css' ];
+		$files = [ 'css/theme.css', 'style.css', 'css/forms.css' ];
+	}
+	if ( dekorsever_has_quiz() ) {
+		$files[] = file_exists( $dir . '/css/quiz.min.css' ) ? 'css/quiz.min.css' : 'css/quiz.css';
 	}
 	foreach ( $files as $file ) {
 		echo '<link href="' . esc_url( $uri . '/' . $file . '?ver=' . filemtime( $dir . '/' . $file ) ) . '" rel="stylesheet">' . "\n";

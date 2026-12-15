@@ -1,0 +1,62 @@
+:root {
+	--corporate-color-1: #ff5147;
+	--corporate-color-hover-1: #e74940;
+	--corporate-color-2: #2292bb;
+}
+
+/* Input file */
+.custom-file-button input[type=file] {
+	/* margin-left: -2px; */
+	color: #191919;
+	font-family: HelveticaNeueCyr-Light;
+	font-size: 18px;
+	font-size: 18px;
+}
+
+.custom-file-button input[type=file]::-webkit-file-upload-button {
+	display: none;
+}
+
+.custom-file-button input[type=file]::file-selector-button {
+	display: none;
+}
+
+.custom-file-button:hover label {
+	background-color: var(--corporate-color-hover-1);
+	cursor: pointer;
+}
+
+.custom-file-button .form-control {
+	border: none;
+}
+
+.input-group:not(.has-validation)>:not(:last-child):not(.dropdown-toggle):not(.dropdown-menu) {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+	border: none;
+}
+
+.input-group>:not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+    margin-left: 0;
+	padding-top: 10px;
+}
+
+.input-group-text {
+    display: flex;
+    align-items: center;
+    padding-top: 5px;
+	padding-left: 55px;
+	padding-right: 55px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+    white-space: nowrap;
+    background-color: var(--corporate-color-1);
+    border: 1px solid var(--corporate-color-1);
+    border-radius: 0.5rem !important;
+	color: #ffff;
+	/* font-family: Gilroy-Regular; */
+	font-size: 20px;
+	transition: .2s;
+}
+/* End input file */
