@@ -333,12 +333,11 @@ function dekorsever_schema_breadcrumbs() {
 	if ( ! class_exists( 'WC_Breadcrumb' ) ) {
 		return null;
 	}
-	$defaults = apply_filters( 'woocommerce_breadcrumb_defaults', [ 'home' => 'Главная' ] );
-	$bc       = new WC_Breadcrumb();
-	if ( ! empty( $defaults['home'] ) ) {
-		$bc->add_crumb( wp_strip_all_tags( $defaults['home'] ), apply_filters( 'woocommerce_breadcrumb_home_url', home_url( '/' ) ) );
-	}
+	// Тема убирает текстовую «Главную» из крошек (вместо неё иконка-ссылка),
+	// поэтому в разметку добавляем её сами — после фильтров темы, первой позицией.
+	$bc     = new WC_Breadcrumb();
 	$crumbs = $bc->generate();
+	array_unshift( $crumbs, [ 'Главная', home_url( '/' ) ] );
 	if ( count( $crumbs ) < 2 ) {
 		return null;
 	}
