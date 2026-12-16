@@ -419,6 +419,25 @@ add_filter( 'wp_sitemaps_posts_query_args', function ( $args, $post_type ) {
 	return $args;
 }, 10, 2 );
 
+// Архив портфолио (/portfolio/) — первым адресом в карте портфолио
+add_filter( 'wp_sitemaps_posts_pre_url_list', function ( $list, $post_type, $page_num ) {
+	static $busy = false;
+	if ( $busy || null !== $list || 'portfolio' !== $post_type || 1 !== (int) $page_num ) {
+		return $list;
+	}
+	$archive = get_post_type_archive_link( 'portfolio' );
+	$server  = wp_sitemaps_get_server();
+	$posts   = $server ? $server->registry->get_provider( 'posts' ) : null;
+	if ( ! $archive || ! $posts ) {
+		return $list;
+	}
+	$busy = true;
+	$urls = $posts->get_url_list( 1, 'portfolio' );
+	$busy = false;
+	array_unshift( $urls, [ 'loc' => $archive ] );
+	return $urls;
+}, 10, 3 );
+
 // Дата изменения у записей.
 add_filter( 'wp_sitemaps_posts_entry', function ( $entry, $post ) {
 	$entry['lastmod'] = get_post_modified_time( 'c', true, $post );
