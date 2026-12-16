@@ -745,5 +745,4 @@
 	<!-- /container -->
 </section>
 
-<link rel="stylesheet" href="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/quiz.css" />
 <script type="module" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/kitchen/quiz-kitchen.js"></script>

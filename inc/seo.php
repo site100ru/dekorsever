@@ -572,18 +572,30 @@ add_filter( 'template_include', function ( $template ) {
 	return $template;
 }, 9999 );
 
-/** Есть ли на странице квиз (каталог/категории, главная, «Кухни на заказ»). */
-function dekorsever_has_quiz() {
-	if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) {
-		return true;
-	}
+/**
+ * Какой квиз на странице:
+ * 'kitchen' — template-parts/quiz/kitchen (главная, а также поиск/404 через index.php, «Кухни на заказ»);
+ * 'catalog' — старый квиз в woocommerce/archive-product.php (каталог, категории, метки);
+ * '' — квиза нет.
+ */
+function dekorsever_quiz_type() {
 	$template = isset( $GLOBALS['dekorsever_template'] ) ? $GLOBALS['dekorsever_template'] : '';
-	return in_array( $template, [ 'index.php', 'archive-product.php', 'archive-product-portfolio-2.php', 'taxonomy-product-cat.php', 'taxonomy-product-tag.php' ], true );
+	if ( in_array( $template, [ 'index.php', 'archive-product-portfolio-2.php' ], true ) ) {
+		return 'kitchen';
+	}
+	if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) {
+		return 'catalog';
+	}
+	if ( in_array( $template, [ 'archive-product.php', 'taxonomy-product-cat.php', 'taxonomy-product-tag.php' ], true ) ) {
+		return 'catalog';
+	}
+	return '';
 }
 
 /*
- * Бандл: theme.css + style.css + forms.css. Стили квиза (css/quiz.css -> css/quiz.min.css)
- * подключаются отдельно и только на страницах с квизом.
+ * Бандл: theme.css + style.css + forms.css. Стили квиза подключаются отдельно и только
+ * на страницах с квизом: квиз кухни — template-parts/quiz/quiz.min.css (в нём уже есть
+ * все правила css/quiz.css), квиз каталога — css/quiz.min.css. Сжатие: npx csso-cli.
  */
 function dekorsever_theme_css_links() {
 	$dir = get_stylesheet_directory();
@@ -593,7 +605,10 @@ function dekorsever_theme_css_links() {
 	} else {
 		$files = [ 'css/theme.css', 'style.css', 'css/forms.css' ];
 	}
-	if ( dekorsever_has_quiz() ) {
+	$quiz = dekorsever_quiz_type();
+	if ( 'kitchen' === $quiz ) {
+		$files[] = file_exists( $dir . '/template-parts/quiz/quiz.min.css' ) ? 'template-parts/quiz/quiz.min.css' : 'template-parts/quiz/quiz.css';
+	} elseif ( 'catalog' === $quiz ) {
 		$files[] = file_exists( $dir . '/css/quiz.min.css' ) ? 'css/quiz.min.css' : 'css/quiz.css';
 	}
 	foreach ( $files as $file ) {
