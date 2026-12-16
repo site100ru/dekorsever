@@ -830,7 +830,7 @@
 		<script src="<?php echo get_stylesheet_directory_uri(); ?>/js/jquery-1.5.1.min.js"></script>
 		
 		<!-- Theme JS -->
-		<script src="<?php echo get_stylesheet_directory_uri(); ?>/js/theme.js"></script>
+		<script src="<?php echo get_stylesheet_directory_uri(); ?>/js/theme.min.js?ver=<?php echo filemtime( get_stylesheet_directory() . '/js/theme.min.js' ); ?>"></script>
 		
 		<!-- Menu -->
 		<script>vyezjalo();</script>
