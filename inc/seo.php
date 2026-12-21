@@ -61,7 +61,7 @@ function dekorsever_canonical_url() {
 	}
 	$url = '';
 	if ( is_front_page() ) {
-		$url = home_url( '/' );
+		$url = untrailingslashit( home_url() );
 	} elseif ( function_exists( 'is_shop' ) && is_shop() ) {
 		$url = get_permalink( wc_get_page_id( 'shop' ) );
 	} elseif ( is_singular() ) {
@@ -243,7 +243,7 @@ function dekorsever_schema_local_business() {
 		'@type'                     => 'FurnitureStore',
 		'@id'                       => home_url( '/#organization' ),
 		'name'                      => $org['name'],
-		'url'                       => home_url( '/' ),
+		'url'                       => untrailingslashit( home_url() ),
 		'logo'                      => get_stylesheet_directory_uri() . '/img/ico/logo.svg',
 		'image'                     => get_stylesheet_directory_uri() . '/img/ico/logo.svg',
 		'description'               => get_bloginfo( 'description' ),
@@ -337,7 +337,7 @@ function dekorsever_schema_breadcrumbs() {
 	// поэтому в разметку добавляем её сами — после фильтров темы, первой позицией.
 	$bc     = new WC_Breadcrumb();
 	$crumbs = $bc->generate();
-	array_unshift( $crumbs, [ 'Главная', home_url( '/' ) ] );
+	array_unshift( $crumbs, [ 'Главная', untrailingslashit( home_url() ) ] );
 	if ( count( $crumbs ) < 2 ) {
 		return null;
 	}
@@ -436,7 +436,7 @@ function dekorsever_sitemap_urls() {
 			$latest = $d;
 		}
 	}
-	$add( home_url( '/' ), $latest, 'daily', '1.0' );
+	$add( untrailingslashit( home_url() ), $latest, 'daily', '1.0' );
 
 	// Каталог (страница магазина) и категории товаров.
 	if ( function_exists( 'wc_get_page_id' ) && wc_get_page_id( 'shop' ) > 0 ) {
