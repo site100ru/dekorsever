@@ -700,7 +700,7 @@ function dekorsever_fix_img_alts( $html ) {
 			return $tag; // alt уже осмысленный
 		}
 		$src        = isset( $s[2] ) ? $s[2] : '';
-		$decorative = false !== strpos( $src, '/img/ico/' ) || preg_match( '/\.svg(\?|$)/i', $src );
+		$decorative = false !== strpos( $src, '/ico/' ) || false !== strpos( $src, 'mc.yandex.ru/watch/' ) || preg_match( '/\.svg(\?|$)/i', $src );
 		$alt        = $decorative ? '' : $context . ' — фото ' . ( ++$n );
 
 		$tag = preg_replace( '/\salt\s*=\s*(["\']).*?\1/is', '', $tag );
