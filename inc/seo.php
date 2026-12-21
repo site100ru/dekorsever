@@ -87,6 +87,10 @@ function dekorsever_robots_meta() {
 	if ( function_exists( 'is_cart' ) && ( is_cart() || is_checkout() || is_account_page() ) ) {
 		return 'noindex, nofollow';
 	}
+	// Метки товаров (например, /product-tag/portfolio/) — служебные, повторяют каталог.
+	if ( is_tax( 'product_tag' ) ) {
+		return 'noindex, follow';
+	}
 	// Страницы с фильтрами/сортировкой — дубли основной категории.
 	if ( dekorsever_has_filter_params() ) {
 		return 'noindex, follow';
@@ -124,8 +128,15 @@ function dekorsever_get_title() {
 		ob_start();
 		echo_title();
 		$title = trim( html_entity_decode( wp_strip_all_tags( ob_get_clean() ), ENT_QUOTES, 'UTF-8' ) );
-		if ( dekorsever_paged() > 1 && false === strpos( $title, 'страница' ) ) {
-			$title .= dekorsever_page_suffix();
+		if ( ! is_404() && ! is_front_page() ) {
+			// Единый вид: «Название — страница N — Декор-Север» (без дублей «Страница N» от WordPress и «- Декор-Север»).
+			$title    = preg_replace( '/\s*[—–-]\s*страница\s+\d+/iu', '', $title );
+			$site_re  = '/\s*[—–-]\s*' . preg_quote( $site, '/' ) . '\s*$/u';
+			if ( preg_match( $site_re, $title ) ) {
+				$title = preg_replace( $site_re, '', $title ) . dekorsever_page_suffix() . ' — ' . $site;
+			} else {
+				$title .= dekorsever_page_suffix();
+			}
 		}
 	}
 	return $title;
@@ -154,7 +165,7 @@ function dekorsever_get_description() {
 	if ( '' === $desc && ! is_404() ) {
 		$desc = get_bloginfo( 'description' );
 	}
-	if ( dekorsever_paged() > 1 ) {
+	if ( dekorsever_paged() > 1 && ! is_404() ) {
 		$desc .= ' Страница ' . dekorsever_paged() . '.';
 	}
 	if ( function_exists( 'mb_strlen' ) && mb_strlen( $desc ) > 300 ) {
