@@ -574,7 +574,7 @@ function custom_robots_txt($output) {
 	$output .= "Disallow: */cart/*\n";
 	$output .= "Disallow: */my-account/*\n";
 	$output .= "Disallow: */actions/*\n";
-	$output .= "Sitemap: " . home_url( "/wp-sitemap.xml" ) . "\n";
+	$output .= "Sitemap: " . home_url( "/sitemap.xml" ) . "\n";
 	return $output;
 }
 /*** END ДЕЛАЕМ ФАЙЛ ROBOTS.TXT ***/

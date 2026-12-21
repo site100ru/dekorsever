@@ -1,7 +1,7 @@
 <?php
 /**
  * SEO: title/description, canonical, robots, Schema.org (JSON-LD),
- * карта сайта (wp-sitemap.xml), alt у изображений, объединённый CSS.
+ * карта сайта (/sitemap.xml), alt у изображений, объединённый CSS.
  *
  * Шапки (header-2.php, header-3.php) не вызывают wp_head(), поэтому всё
  * выводится функцией dekorsever_seo_head(), которая вызывается в <head>.
@@ -368,45 +368,46 @@ function dekorsever_schema_breadcrumbs() {
 }
 
 /* =========================================================================
- * Карта сайта: штатная wp-sitemap.xml (сам WordPress делает 301 с /sitemap.xml,
- * если на сервере нет одноимённого статического файла).
+ * Карта сайта: один файл /sitemap.xml (urlset) со всеми адресами:
+ * loc, lastmod, changefreq, priority. Штатная wp-sitemap.xml отключена.
+ * ВАЖНО: на сервере не должно быть статического файла sitemap.xml в корне,
+ * иначе веб-сервер отдаст его, не доходя до WordPress.
  * ========================================================================= */
 
-// Без пользователей (страницы авторов закрыты в robots.txt).
-add_filter( 'wp_sitemaps_add_provider', function ( $provider, $name ) {
-	return 'users' === $name ? false : $provider;
-}, 10, 2 );
+add_filter( 'wp_sitemaps_enabled', '__return_false' );
 
-// Без атрибутов товаров (pa_*) и служебных таксономий.
-add_filter( 'wp_sitemaps_taxonomies', function ( $taxonomies ) {
-	foreach ( array_keys( $taxonomies ) as $tax ) {
-		if ( 0 === strpos( $tax, 'pa_' ) || in_array( $tax, [ 'product_shipping_class', 'post_format' ], true ) ) {
-			unset( $taxonomies[ $tax ] );
-		}
-	}
-	return $taxonomies;
-} );
+/** Дата в формате карты: 2026-12-21T12:23:10+00:00 */
+function dekorsever_sitemap_date( $gmt_mysql_date ) {
+	$ts = $gmt_mysql_date ? strtotime( $gmt_mysql_date . ' UTC' ) : 0;
+	return $ts > 0 ? gmdate( 'Y-m-d\TH:i:s+00:00', $ts ) : '';
+}
 
-// Без рубрики «Без рубрики» (закрыта в robots.txt).
-add_filter( 'wp_sitemaps_taxonomies_query_args', function ( $args, $taxonomy ) {
-	if ( 'category' === $taxonomy ) {
-		$args['exclude'] = array_merge( isset( $args['exclude'] ) ? (array) $args['exclude'] : [], [ (int) get_option( 'default_category' ) ] );
+/** Последнее изменение записей типа $post_type (опционально — в термине). */
+function dekorsever_sitemap_last_modified( $post_type, $term = null ) {
+	$args = [
+		'post_type'              => $post_type,
+		'post_status'            => 'publish',
+		'posts_per_page'         => 1,
+		'orderby'                => 'modified',
+		'order'                  => 'DESC',
+		'fields'                 => 'ids',
+		'no_found_rows'          => true,
+		'update_post_term_cache' => false,
+		'update_post_meta_cache' => false,
+	];
+	if ( $term ) {
+		$args['tax_query'] = [ [ 'taxonomy' => $term->taxonomy, 'terms' => $term->term_id, 'include_children' => true ] ];
 	}
-	return $args;
-}, 10, 2 );
+	$ids = get_posts( $args );
+	return $ids ? get_post_field( 'post_modified_gmt', $ids[0] ) : '';
+}
 
-// Без служебных страниц (корзина, оформление, аккаунт, оплата, акции — закрыты в robots.txt).
-add_filter( 'wp_sitemaps_posts_query_args', function ( $args, $post_type ) {
-	if ( 'page' !== $post_type ) {
-		return $args;
-	}
-	$exclude = [];
+/** Страницы, которые не должны попадать в карту (служебные, закрытые в robots.txt). */
+function dekorsever_sitemap_excluded_pages() {
+	$exclude = [ (int) get_option( 'page_on_front' ) ];
 	if ( function_exists( 'wc_get_page_id' ) ) {
-		foreach ( [ 'cart', 'checkout', 'myaccount' ] as $wc_page ) {
-			$id = wc_get_page_id( $wc_page );
-			if ( $id > 0 ) {
-				$exclude[] = $id;
-			}
+		foreach ( [ 'shop', 'cart', 'checkout', 'myaccount' ] as $wc_page ) {
+			$exclude[] = (int) wc_get_page_id( $wc_page );
 		}
 	}
 	foreach ( [ 'payment', 'actions', 'cart', 'my-account', 'checkout' ] as $slug ) {
@@ -415,34 +416,147 @@ add_filter( 'wp_sitemaps_posts_query_args', function ( $args, $post_type ) {
 			$exclude[] = $page->ID;
 		}
 	}
-	$args['post__not_in'] = array_merge( isset( $args['post__not_in'] ) ? (array) $args['post__not_in'] : [], array_unique( $exclude ) );
-	return $args;
-}, 10, 2 );
+	return array_values( array_filter( array_unique( $exclude ) ) );
+}
 
-// Архив портфолио (/portfolio/) — первым адресом в карте портфолио
-add_filter( 'wp_sitemaps_posts_pre_url_list', function ( $list, $post_type, $page_num ) {
-	static $busy = false;
-	if ( $busy || null !== $list || 'portfolio' !== $post_type || 1 !== (int) $page_num ) {
-		return $list;
-	}
-	$archive = get_post_type_archive_link( 'portfolio' );
-	$server  = wp_sitemaps_get_server();
-	$posts   = $server ? $server->registry->get_provider( 'posts' ) : null;
-	if ( ! $archive || ! $posts ) {
-		return $list;
-	}
-	$busy = true;
-	$urls = $posts->get_url_list( 1, 'portfolio' );
-	$busy = false;
-	array_unshift( $urls, [ 'loc' => $archive ] );
-	return $urls;
-}, 10, 3 );
+/** Список адресов карты: [ loc, lastmod(GMT mysql), changefreq, priority ]. */
+function dekorsever_sitemap_urls() {
+	$urls = [];
+	$add  = function ( $loc, $lastmod, $freq, $prio ) use ( &$urls ) {
+		if ( $loc && ! isset( $urls[ $loc ] ) ) {
+			$urls[ $loc ] = [ $loc, $lastmod, $freq, $prio ];
+		}
+	};
 
-// Дата изменения у записей.
-add_filter( 'wp_sitemaps_posts_entry', function ( $entry, $post ) {
-	$entry['lastmod'] = get_post_modified_time( 'c', true, $post );
-	return $entry;
-}, 10, 2 );
+	// Главная — дата последнего изменения чего угодно на сайте.
+	$latest = '';
+	foreach ( [ 'product', 'portfolio', 'page', 'post' ] as $pt ) {
+		$d = post_type_exists( $pt ) ? dekorsever_sitemap_last_modified( $pt ) : '';
+		if ( $d > $latest ) {
+			$latest = $d;
+		}
+	}
+	$add( home_url( '/' ), $latest, 'daily', '1.0' );
+
+	// Каталог (страница магазина) и категории товаров.
+	if ( function_exists( 'wc_get_page_id' ) && wc_get_page_id( 'shop' ) > 0 ) {
+		$add( get_permalink( wc_get_page_id( 'shop' ) ), dekorsever_sitemap_last_modified( 'product' ), 'weekly', '0.9' );
+	}
+	if ( taxonomy_exists( 'product_cat' ) ) {
+		$terms = get_terms( [ 'taxonomy' => 'product_cat', 'hide_empty' => true ] );
+		foreach ( is_wp_error( $terms ) ? [] : $terms as $term ) {
+			if ( 'uncategorized' === $term->slug ) {
+				continue;
+			}
+			$link = get_term_link( $term );
+			if ( ! is_wp_error( $link ) ) {
+				$add( $link, dekorsever_sitemap_last_modified( 'product', $term ), 'weekly', '0.8' );
+			}
+		}
+	}
+
+	// Страницы (услуги, «Кухни на заказ», контакты и т.д.).
+	$pages = get_posts( [
+		'post_type'      => 'page',
+		'post_status'    => 'publish',
+		'posts_per_page' => -1,
+		'post__not_in'   => dekorsever_sitemap_excluded_pages(),
+		'has_password'   => false,
+		'orderby'        => 'menu_order title',
+		'order'          => 'ASC',
+	] );
+	foreach ( $pages as $p ) {
+		$add( get_permalink( $p ), $p->post_modified_gmt, 'monthly', '0.7' );
+	}
+
+	// Портфолио: архив /portfolio/ и рубрики /portfolio-cat/...
+	if ( post_type_exists( 'portfolio' ) ) {
+		$add( get_post_type_archive_link( 'portfolio' ), dekorsever_sitemap_last_modified( 'portfolio' ), 'weekly', '0.7' );
+		if ( taxonomy_exists( 'portfolio-cat' ) ) {
+			$terms = get_terms( [ 'taxonomy' => 'portfolio-cat', 'hide_empty' => true ] );
+			foreach ( is_wp_error( $terms ) ? [] : $terms as $term ) {
+				$link = get_term_link( $term );
+				if ( ! is_wp_error( $link ) ) {
+					$add( $link, dekorsever_sitemap_last_modified( 'portfolio', $term ), 'monthly', '0.6' );
+				}
+			}
+		}
+	}
+
+	// Товары и записи блога. Отдельные работы портфолио (/portfolio/<работа>/) не выводятся.
+	foreach ( [ 'product' => '0.6', 'post' => '0.5' ] as $pt => $prio ) {
+		if ( ! post_type_exists( $pt ) ) {
+			continue;
+		}
+		$items = get_posts( [
+			'post_type'      => $pt,
+			'post_status'    => 'publish',
+			'posts_per_page' => -1,
+			'has_password'   => false,
+			'orderby'        => 'date',
+			'order'          => 'DESC',
+		] );
+		foreach ( $items as $p ) {
+			$add( get_permalink( $p ), $p->post_modified_gmt, 'monthly', $prio );
+		}
+	}
+
+	return apply_filters( 'dekorsever_sitemap_urls', array_values( $urls ) );
+}
+
+/** XML карты (кэшируется на 12 часов, сбрасывается при сохранении записей/терминов). */
+function dekorsever_sitemap_xml() {
+	$xml = get_transient( 'dekorsever_sitemap_xml' );
+	if ( false !== $xml ) {
+		return $xml;
+	}
+	$xml  = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+	$xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+	foreach ( dekorsever_sitemap_urls() as $u ) {
+		$xml .= "\t<url>\n";
+		$xml .= "\t\t<loc>" . esc_xml( $u[0] ) . "</loc>\n";
+		$lastmod = dekorsever_sitemap_date( $u[1] );
+		if ( $lastmod ) {
+			$xml .= "\t\t<lastmod>" . $lastmod . "</lastmod>\n";
+		}
+		$xml .= "\t\t<changefreq>" . $u[2] . "</changefreq>\n";
+		$xml .= "\t\t<priority>" . $u[3] . "</priority>\n";
+		$xml .= "\t</url>\n";
+	}
+	$xml .= '</urlset>' . "\n";
+	set_transient( 'dekorsever_sitemap_xml', $xml, 12 * HOUR_IN_SECONDS );
+	return $xml;
+}
+
+function dekorsever_sitemap_flush() {
+	delete_transient( 'dekorsever_sitemap_xml' );
+}
+add_action( 'save_post', 'dekorsever_sitemap_flush' );
+add_action( 'deleted_post', 'dekorsever_sitemap_flush' );
+add_action( 'trashed_post', 'dekorsever_sitemap_flush' );
+add_action( 'created_term', 'dekorsever_sitemap_flush' );
+add_action( 'edited_term', 'dekorsever_sitemap_flush' );
+add_action( 'delete_term', 'dekorsever_sitemap_flush' );
+
+// Отдаём /sitemap.xml (и старые адреса wp-sitemap*.xml → 301 на него).
+add_action( 'parse_request', function ( $wp ) {
+	$path = trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? $_SERVER['REQUEST_URI'] : '', PHP_URL_PATH ), '/' );
+	$home = trim( (string) wp_parse_url( home_url(), PHP_URL_PATH ), '/' );
+	if ( $home && 0 === strpos( $path, $home . '/' ) ) {
+		$path = substr( $path, strlen( $home ) + 1 );
+	}
+	if ( 'sitemap.xml' === $path ) {
+		status_header( 200 );
+		header( 'Content-Type: application/xml; charset=UTF-8' );
+		header( 'X-Robots-Tag: noindex, follow' );
+		echo dekorsever_sitemap_xml(); // phpcs:ignore WordPress.Security.EscapeOutput
+		exit;
+	}
+	if ( preg_match( '#^wp-sitemap.*\.xml$#', $path ) ) {
+		wp_safe_redirect( home_url( '/sitemap.xml' ), 301 );
+		exit;
+	}
+}, 0 );
 
 /* =========================================================================
  * alt у изображений
