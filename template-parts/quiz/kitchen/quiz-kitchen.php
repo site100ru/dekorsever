@@ -745,4 +745,4 @@
 	<!-- /container -->
 </section>
 
-<script type="module" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/kitchen/quiz-kitchen.js"></script>
+<script type="module" src="<?php echo get_stylesheet_directory_uri(); ?>/template-parts/quiz/kitchen/quiz-kitchen.min.js?ver=<?php echo filemtime( get_stylesheet_directory() . '/template-parts/quiz/kitchen/quiz-kitchen.min.js' ); ?>"></script>
