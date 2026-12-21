@@ -532,25 +532,25 @@ function dekorsever_sitemap_xml() {
 		return $xml;
 	}
 	$xml  = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-$xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+	$xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
 	foreach ( dekorsever_sitemap_urls() as $u ) {
-	$xml .= "\t<url>\n";
+		$xml .= "\t<url>\n";
 		$xml .= "\t\t<loc>" . esc_xml( $u[0] ) . "</loc>\n";
 		$lastmod = dekorsever_sitemap_date( $u[1] );
 		if ( $lastmod ) {
-		$xml .= "\t\t<lastmod>" . $lastmod . "</lastmod>\n";
+			$xml .= "\t\t<lastmod>" . $lastmod . "</lastmod>\n";
 		}
 		$xml .= "\t\t<changefreq>" . $u[2] . "</changefreq>\n";
 		$xml .= "\t\t<priority>" . $u[3] . "</priority>\n";
 		$xml .= "\t</url>\n";
 	}
 	$xml .= '</urlset>' . "\n";
-set_transient( 'dekorsever_sitemap_xml', $xml, 12 * HOUR_IN_SECONDS );
-return $xml;
+	set_transient( 'dekorsever_sitemap_xml', $xml, 12 * HOUR_IN_SECONDS );
+	return $xml;
 }
 
 function dekorsever_sitemap_flush() {
-delete_transient( 'dekorsever_sitemap_xml' );
+	delete_transient( 'dekorsever_sitemap_xml' );
 }
 add_action( 'save_post', 'dekorsever_sitemap_flush' );
 add_action( 'deleted_post', 'dekorsever_sitemap_flush' );
@@ -561,121 +561,211 @@ add_action( 'delete_term', 'dekorsever_sitemap_flush' );
 
 // Отдаём /sitemap.xml (и старые адреса wp-sitemap*.xml → 301 на него).
 add_action( 'parse_request', function ( $wp ) {
-$path = trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? $_SERVER['REQUEST_URI'] : '', PHP_URL_PATH ), '/' );
-$home = trim( (string) wp_parse_url( home_url(), PHP_URL_PATH ), '/' );
-if ( $home && 0 === strpos( $path, $home . '/' ) ) {
-$path = substr( $path, strlen( $home ) + 1 );
-}
-if ( 'sitemap.xml' === $path ) {
-status_header( 200 );
-header( 'Content-Type: application/xml; charset=UTF-8' );
-header( 'X-Robots-Tag: noindex, follow' );
-echo dekorsever_sitemap_xml(); // phpcs:ignore WordPress.Security.EscapeOutput
-exit;
-}
-if ( preg_match( '#^wp-sitemap.*\.xml$#', $path ) ) {
-wp_safe_redirect( home_url( '/sitemap.xml' ), 301 );
-exit;
-}
+	$path = trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? $_SERVER['REQUEST_URI'] : '', PHP_URL_PATH ), '/' );
+	$home = trim( (string) wp_parse_url( home_url(), PHP_URL_PATH ), '/' );
+	if ( $home && 0 === strpos( $path, $home . '/' ) ) {
+		$path = substr( $path, strlen( $home ) + 1 );
+	}
+	if ( 'sitemap.xml' === $path ) {
+		status_header( 200 );
+		header( 'Content-Type: application/xml; charset=UTF-8' );
+		header( 'X-Robots-Tag: noindex, follow' );
+		echo dekorsever_sitemap_xml(); // phpcs:ignore WordPress.Security.EscapeOutput
+		exit;
+	}
+	if ( preg_match( '#^wp-sitemap.*\.xml$#', $path ) ) {
+		wp_safe_redirect( home_url( '/sitemap.xml' ), 301 );
+		exit;
+	}
 }, 0 );
 
 /* =========================================================================
-* alt у изображений
-* ========================================================================= */
+ * alt у изображений
+ * ========================================================================= */
 
 // Картинки из медиатеки (товары, галереи): пустой alt -> название товара/записи.
 add_filter( 'wp_get_attachment_image_attributes', function ( $attr, $attachment ) {
-if ( isset( $attr['alt'] ) && '' !== trim( $attr['alt'] ) ) {
-return $attr;
-}
-$alt = '';
-if ( in_the_loop() ) {
-$alt = get_the_title();
-}
-if ( ! $alt && $attachment->post_parent ) {
-$alt = get_the_title( $attachment->post_parent );
-}
-if ( ! $alt ) {
-$alt = $attachment->post_title;
-}
-$attr['alt'] = wp_strip_all_tags( $alt );
-return $attr;
+	if ( isset( $attr['alt'] ) && '' !== trim( $attr['alt'] ) ) {
+		return $attr;
+	}
+	$alt = '';
+	if ( in_the_loop() ) {
+		$alt = get_the_title();
+	}
+	if ( ! $alt && $attachment->post_parent ) {
+		$alt = get_the_title( $attachment->post_parent );
+	}
+	if ( ! $alt ) {
+		$alt = $attachment->post_title;
+	}
+	$attr['alt'] = wp_strip_all_tags( $alt );
+	return $attr;
 }, 20, 2 );
 
 /** Заголовок текущей страницы для alt по умолчанию. */
 function dekorsever_alt_context() {
-if ( is_front_page() ) {
-return 'Мебель на заказ Декор-Север';
-}
-if ( is_singular() ) {
-return wp_strip_all_tags( get_the_title( get_queried_object_id() ) );
-}
-$obj = get_queried_object();
-if ( $obj instanceof WP_Term ) {
-return $obj->name;
-}
-if ( function_exists( 'is_shop' ) && is_shop() ) {
-return 'Каталог мебели на заказ';
-}
-if ( $obj && ! empty( $obj->label ) ) {
-return $obj->label;
-}
-return 'Декор-Север';
+	if ( is_front_page() ) {
+		return 'Мебель на заказ Декор-Север';
+	}
+	if ( is_singular() ) {
+		return wp_strip_all_tags( get_the_title( get_queried_object_id() ) );
+	}
+	$obj = get_queried_object();
+	if ( $obj instanceof WP_Term ) {
+		return $obj->name;
+	}
+	if ( function_exists( 'is_shop' ) && is_shop() ) {
+		return 'Каталог мебели на заказ';
+	}
+	if ( $obj && ! empty( $obj->label ) ) {
+		return $obj->label;
+	}
+	return 'Декор-Север';
 }
 
 /**
-* alt из медиатеки: «файл в uploads (_wp_attached_file) → _wp_attachment_image_alt».
-* Нужен для картинок, которые шаблоны выводят по URL (портфолио: мета _img-N), а не через wp_get_attachment_image().
-* Один запрос, кэш в transient; сбрасывается при изменении alt в админке.
-*/
+ * alt из медиатеки: «файл в uploads (_wp_attached_file) → _wp_attachment_image_alt».
+ * Нужен для картинок, которые шаблоны выводят по URL (портфолио: мета _img-N), а не через wp_get_attachment_image().
+ * Один запрос, кэш в transient; сбрасывается при изменении alt в админке.
+ */
 function dekorsever_img_alt_map() {
-static $map = null;
-if ( null !== $map ) {
-return $map;
-}
-$map = get_transient( 'dekorsever_img_alt_map' );
-if ( ! is_array( $map ) ) {
-global $wpdb;
-$rows = $wpdb->get_results(
-"SELECT f.meta_value AS file, a.meta_value AS alt
-FROM {$wpdb->postmeta} f
-JOIN {$wpdb->postmeta} a ON a.post_id = f.post_id AND a.meta_key = '_wp_attachment_image_alt'
-WHERE f.meta_key = '_wp_attached_file' AND a.meta_value <> ''"
-	);
-	$map = [];
-	foreach ( $rows as $row ) {
-	$map[ $row->file ] = $row->alt;
+	static $map = null;
+	if ( null !== $map ) {
+		return $map;
 	}
-	set_transient( 'dekorsever_img_alt_map', $map, DAY_IN_SECONDS );
+	$map = get_transient( 'dekorsever_img_alt_map' );
+	if ( ! is_array( $map ) ) {
+		global $wpdb;
+		$rows = $wpdb->get_results(
+			"SELECT f.meta_value AS file, a.meta_value AS alt
+			 FROM {$wpdb->postmeta} f
+			 JOIN {$wpdb->postmeta} a ON a.post_id = f.post_id AND a.meta_key = '_wp_attachment_image_alt'
+			 WHERE f.meta_key = '_wp_attached_file' AND a.meta_value <> ''"
+		);
+		$map = [];
+		foreach ( $rows as $row ) {
+			$map[ $row->file ] = $row->alt;
+		}
+		set_transient( 'dekorsever_img_alt_map', $map, DAY_IN_SECONDS );
 	}
 	return $map;
-	}
+}
 
-	foreach ( [ 'added_post_meta', 'updated_post_meta', 'deleted_post_meta' ] as $dekorsever_hook ) {
+foreach ( [ 'added_post_meta', 'updated_post_meta', 'deleted_post_meta' ] as $dekorsever_hook ) {
 	add_action( $dekorsever_hook, function ( $meta_id, $post_id, $meta_key ) {
-	if ( '_wp_attachment_image_alt' === $meta_key || '_wp_attached_file' === $meta_key ) {
-	delete_transient( 'dekorsever_img_alt_map' );
-	}
+		if ( '_wp_attachment_image_alt' === $meta_key || '_wp_attached_file' === $meta_key ) {
+			delete_transient( 'dekorsever_img_alt_map' );
+		}
 	}, 10, 3 );
-	}
+}
 
-	/** alt из медиатеки по src картинки из uploads или null. */
-	function dekorsever_img_alt_lookup( $src ) {
+/** alt из медиатеки по src картинки из uploads или null. */
+function dekorsever_img_alt_lookup( $src ) {
 	$pos = strpos( $src, '/wp-content/uploads/' );
 	if ( false === $pos ) {
-	return null;
+		return null;
 	}
 	$key = rawurldecode( strtok( substr( $src, $pos + 20 ), '?#' ) );
 	$key = preg_replace( '/-\d+x\d+(?=\.\w+$)/', '', $key );
 	$map = dekorsever_img_alt_map();
 	return isset( $map[ $key ] ) ? $map[ $key ] : null;
-	}
+}
 
-	/**
-	* Дописывает alt всем <img> в HTML-странице: для uploads — из медиатеки (dekorsever_img_alt_map()),
-	* иначе — тем, у которых его нет, он пустой или "...".
-	* Иконки (/img/ico/, .svg) — декоративные: alt="".
-	* Остальные — «<заголовок страницы> — фото N».
-		*/
-		function dekorsever_fix_img_alts( $html ) {
-		if ( false === stripos( $html, '<img' ) ) { return $html; } foreach ( headers_list() as $header ) { if ( 0===stripos( $header, 'content-type:' ) && false===stripos( $header, 'text/html' ) ) { return $html; } } $context=dekorsever_alt_context(); $n=0; return preg_replace_callback( '/<img\b[^>]*>/i' , function ( $m ) use ( $context, &$n ) { $tag=$m[0]; preg_match( '/\ssrc\s*=\s*(["\' ])(.*?)\1/is', $tag, $s ); $mapped=isset( $s[2] ) ? dekorsever_img_alt_lookup( $s[2] ) : null; if ( null !==$mapped && '' !==$mapped ) { $tag=preg_replace( '/\salt\s*=\s*(["\' ]).*?\1/is', '' , $tag ); return preg_replace( '/^<img\b/i' , '<img alt="' . esc_attr( $mapped ) . '"' , $tag ); } if ( preg_match( '/\salt\s*=\s*(["\' ])(.*?)\1/is', $tag, $a ) && '' !==trim( $a[2] ) && '...' !==trim( $a[2] ) ) { return $tag; // alt уже осмысленный } $src=isset( $s[2] ) ? $s[2] : '' ; $decorative=false !==strpos( $src, '/img/ico/' ) || preg_match( '/\.svg(\?|$)/i' , $src ); $alt=$decorative ? '' : $context . ' — фото ' . ( ++$n ); $tag=preg_replace( '/\salt\s*=\s*(["\' ]).*?\1/is', '' , $tag ); return preg_replace( '/^<img\b/i' , '<img alt="' . esc_attr( $alt ) . '"' , $tag ); }, $html ); } add_action( 'template_redirect' , function () { if ( is_admin() || wp_doing_ajax() || is_feed() || is_robots() || get_query_var( 'sitemap' ) || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) { return; } ob_start( 'dekorsever_fix_img_alts' ); }, 99 ); /*=========================================================================* CSS: theme.css + style.css + forms.css собраны в css/bundle.min.css * Если файла нет — подключаются исходники. *=========================================================================*/ // Запоминаем файл шаблона, чтобы понять, есть ли на странице квиз. add_filter( 'template_include' , function ( $template ) { $GLOBALS['dekorsever_template']=basename( (string) $template ); return $template; }, 9999 ); /** * Какой квиз на странице: * 'kitchen' — template-parts/quiz/kitchen (главная, а также поиск/404 через index.php, «Кухни на заказ»); * 'catalog' — старый квиз в woocommerce/archive-product.php (каталог, категории, метки); * '' — квиза нет. */ function dekorsever_quiz_type() { $template=isset( $GLOBALS['dekorsever_template'] ) ? $GLOBALS['dekorsever_template'] : '' ; if ( in_array( $template, [ 'index.php' , 'archive-product-portfolio-2.php' ], true ) ) { return 'kitchen' ; } if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) { return 'catalog' ; } if ( in_array( $template, [ 'archive-product.php' , 'taxonomy-product-cat.php' , 'taxonomy-product-tag.php' ], true ) ) { return 'catalog' ; } return '' ; } /* * Бандл: theme.css + style.css + forms.css. Стили квиза подключаются отдельно и только * на страницах с квизом: квиз кухни — template-parts/quiz/quiz.min.css (в нём уже есть * все правила css/quiz.css), квиз каталога — css/quiz.min.css. Сжатие: npx csso-cli. */ function dekorsever_theme_css_links() { $dir=get_stylesheet_directory(); $uri=get_stylesheet_directory_uri(); if ( file_exists( $dir . '/css/bundle.min.css' ) ) { $files=[ 'css/bundle.min.css' ]; } else { $files=[ 'css/theme.css' , 'style.css' , 'css/forms.css' ]; } $quiz=dekorsever_quiz_type(); if ( 'kitchen'===$quiz ) { $files[]=file_exists( $dir . '/template-parts/quiz/quiz.min.css' ) ? 'template-parts/quiz/quiz.min.css' : 'template-parts/quiz/quiz.css' ; } elseif ( 'catalog'===$quiz ) { $files[]=file_exists( $dir . '/css/quiz.min.css' ) ? 'css/quiz.min.css' : 'css/quiz.css' ; } foreach ( $files as $file ) { echo '<link href="' . esc_url( $uri . '/' . $file . '?ver=' . filemtime( $dir . '/' . $file ) ) . '" rel="stylesheet">' . "\n" ; } }
+/**
+ * Дописывает alt всем <img> в HTML-странице: для uploads — из медиатеки (dekorsever_img_alt_map()),
+ * иначе — тем, у которых его нет, он пустой или "...".
+ * Иконки (/img/ico/, .svg) — декоративные: alt="".
+ * Остальные — «<заголовок страницы> — фото N».
+ */
+function dekorsever_fix_img_alts( $html ) {
+	if ( false === stripos( $html, '<img' ) ) {
+		return $html;
+	}
+	foreach ( headers_list() as $header ) {
+		if ( 0 === stripos( $header, 'content-type:' ) && false === stripos( $header, 'text/html' ) ) {
+			return $html;
+		}
+	}
+	$context = dekorsever_alt_context();
+	$n       = 0;
+	return preg_replace_callback( '/<img\b[^>]*>/i', function ( $m ) use ( $context, &$n ) {
+		$tag = $m[0];
+		preg_match( '/\ssrc\s*=\s*(["\'])(.*?)\1/is', $tag, $s );
+		$mapped = isset( $s[2] ) ? dekorsever_img_alt_lookup( $s[2] ) : null;
+		if ( null !== $mapped && '' !== $mapped ) {
+			$tag = preg_replace( '/\salt\s*=\s*(["\']).*?\1/is', '', $tag );
+			return preg_replace( '/^<img\b/i', '<img alt="' . esc_attr( $mapped ) . '"', $tag );
+		}
+		if ( preg_match( '/\salt\s*=\s*(["\'])(.*?)\1/is', $tag, $a ) && '' !== trim( $a[2] ) && '...' !== trim( $a[2] ) ) {
+			return $tag; // alt уже осмысленный
+		}
+		$src        = isset( $s[2] ) ? $s[2] : '';
+		$decorative = false !== strpos( $src, '/img/ico/' ) || preg_match( '/\.svg(\?|$)/i', $src );
+		$alt        = $decorative ? '' : $context . ' — фото ' . ( ++$n );
+
+		$tag = preg_replace( '/\salt\s*=\s*(["\']).*?\1/is', '', $tag );
+		return preg_replace( '/^<img\b/i', '<img alt="' . esc_attr( $alt ) . '"', $tag );
+	}, $html );
+}
+
+add_action( 'template_redirect', function () {
+	if ( is_admin() || wp_doing_ajax() || is_feed() || is_robots() || get_query_var( 'sitemap' )
+		|| ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+		return;
+	}
+	ob_start( 'dekorsever_fix_img_alts' );
+}, 99 );
+
+/* =========================================================================
+ * CSS: theme.css + style.css + forms.css собраны в css/bundle.min.css
+ * Если файла нет — подключаются исходники.
+ * ========================================================================= */
+// Запоминаем файл шаблона, чтобы понять, есть ли на странице квиз.
+add_filter( 'template_include', function ( $template ) {
+	$GLOBALS['dekorsever_template'] = basename( (string) $template );
+	return $template;
+}, 9999 );
+
+/**
+ * Какой квиз на странице:
+ * 'kitchen' — template-parts/quiz/kitchen (главная, а также поиск/404 через index.php, «Кухни на заказ»);
+ * 'catalog' — старый квиз в woocommerce/archive-product.php (каталог, категории, метки);
+ * '' — квиза нет.
+ */
+function dekorsever_quiz_type() {
+	$template = isset( $GLOBALS['dekorsever_template'] ) ? $GLOBALS['dekorsever_template'] : '';
+	if ( in_array( $template, [ 'index.php', 'archive-product-portfolio-2.php' ], true ) ) {
+		return 'kitchen';
+	}
+	if ( function_exists( 'is_shop' ) && ( is_shop() || is_product_taxonomy() ) ) {
+		return 'catalog';
+	}
+	if ( in_array( $template, [ 'archive-product.php', 'taxonomy-product-cat.php', 'taxonomy-product-tag.php' ], true ) ) {
+		return 'catalog';
+	}
+	return '';
+}
+
+/*
+ * Бандл: theme.css + style.css + forms.css. Стили квиза подключаются отдельно и только
+ * на страницах с квизом: квиз кухни — template-parts/quiz/quiz.min.css (в нём уже есть
+ * все правила css/quiz.css), квиз каталога — css/quiz.min.css. Сжатие: npx csso-cli.
+ */
+function dekorsever_theme_css_links() {
+	$dir = get_stylesheet_directory();
+	$uri = get_stylesheet_directory_uri();
+	if ( file_exists( $dir . '/css/bundle.min.css' ) ) {
+		$files = [ 'css/bundle.min.css' ];
+	} else {
+		$files = [ 'css/theme.css', 'style.css', 'css/forms.css' ];
+	}
+	$quiz = dekorsever_quiz_type();
+	if ( 'kitchen' === $quiz ) {
+		$files[] = file_exists( $dir . '/template-parts/quiz/quiz.min.css' ) ? 'template-parts/quiz/quiz.min.css' : 'template-parts/quiz/quiz.css';
+	} elseif ( 'catalog' === $quiz ) {
+		$files[] = file_exists( $dir . '/css/quiz.min.css' ) ? 'css/quiz.min.css' : 'css/quiz.css';
+	}
+	foreach ( $files as $file ) {
+		echo '<link href="' . esc_url( $uri . '/' . $file . '?ver=' . filemtime( $dir . '/' . $file ) ) . '" rel="stylesheet">' . "\n";
+	}
+}
