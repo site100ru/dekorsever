@@ -56,7 +56,7 @@
                         <div class="col-12 col-md-6 col-xl-3 col-xxl-2 mb-0 mb-md-4">
                             <div class="d-flex align-items-center mb-4">
                                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/clock-ico.svg" alt="Адрес" class="me-3 img-fluid">
-                                <p class="mb-0 text-min-text">Пн-Сб 10:00-19:00, <br> Вс 10:00-17:00</p>
+                                <p class="mb-0 text-min-text">Пн-Пт 9:00-18:00</p>
                             </div>
                         </div>
 

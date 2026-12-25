@@ -219,7 +219,7 @@
 												<img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/clock-ico.svg" class="pt-1">
 											</div>
 											<div class="nav-li-float-right" >
-												<span>Без выходных<br>с 9:00 до 21:00</span>
+												<span>Пн-Пт<br>с 9:00 до 18:00</span>
 											</div>
 											<div style="clear: both;"></div>
 										</div>
@@ -906,7 +906,7 @@
 			<?php echo $counter_body; ?>
 		<?php endif; ?>
 
-        <!-- <?php include get_template_directory() . '/inc/snowflake/snowflake.php'; ?> -->
+        <?php include get_stylesheet_directory() . '/inc/snowflake/snowflake.php'; ?>
 
 	</body>
 </html>

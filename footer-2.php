@@ -53,7 +53,7 @@
 																</div>
 																<a class="nav-link top-menu-tel pt-1 pb-0" href="tel:84993900100">8 (499) 390-01-00</a>
 																<div style="font-size: 12px; font-family: HelveticaNeueCyr-Light; text-transform: none;">
-																	<img src="'.get_stylesheet_directory_uri().'/img/ico/clock-ico.webp" style="width: 10px; position: relative; top: -1px;" class="me-1">Ежедневно с 9:00 до 21:00
+																	<img src="'.get_stylesheet_directory_uri().'/img/ico/clock-ico.webp" style="width: 10px; position: relative; top: -1px;" class="me-1">Пн-Пт с 9:00 до 18:00
 																</div>
 															</li>
 															<li class="nav-item d-xl-none pt-3">
@@ -908,7 +908,7 @@
 			<?php echo $counter_body; ?>
 		<?php endif; ?>
 
-        <!-- <?php include get_template_directory() . '/inc/snowflake/snowflake.php'; ?> -->
+        <?php include get_stylesheet_directory() . '/inc/snowflake/snowflake.php'; ?>
 
 	</body>
 </html>

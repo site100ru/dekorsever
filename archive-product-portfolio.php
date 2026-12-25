@@ -125,7 +125,7 @@
 		<!-- Header nav bottom -->
 		<nav id="top-menu-1" class="header-nav-bottom navbar navbar-expand-lg navbar-light py-0">
 			<div class="container">
-				<a href="/" class="navbar-brand" rel="home" aria-current="page">
+				<a href="/" class="navbar-brand custom-logo-link new-year" rel="home" aria-current="page">
                     <img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/logo-transparent.svg" class="custom-logo" alt="Логотип в шапке" decoding="async" />
                 </a>
 				
@@ -150,7 +150,7 @@
 										</div>
 										<a class="nav-link top-menu-tel pt-1 pb-1" href="tel:84955420215">8 (495) 542-02-15</a><a class="nav-link top-menu-tel pt-1 pb-1" href="tel:89255420215">8 (925) 542-02-15</a>
 										<div class="mb-2" style="font-size: 12px; font-family: HelveticaNeueCyr-Light; text-transform: none;">
-											<img src="'.get_stylesheet_directory_uri().'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 2px;" class="me-1 mb-2">Ежедневно с 9:00 до 18:00
+											<img src="'.get_stylesheet_directory_uri().'/img/ico/clock-ico.svg" style="width: 10px; position: relative; top: 2px;" class="me-1 mb-2">Пн-Пт с 9:00 до 18:00
 										</div>
 									</li>
 									<li class="nav-item d-lg-none">
@@ -182,7 +182,7 @@
 		<!-- Header nav bottom -->
 		<nav class="header-nav-bottom navbar navbar-expand-lg navbar-light py-1 py-lg-0">
 			<div class="container">
-				<a href="/" class="navbar-brand" rel="home" aria-current="page">
+				<a href="/" class="navbar-brand custom-logo-link new-year" rel="home" aria-current="page">
                     <img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/logo.svg" class="custom-logo" alt="Логотип в шапке" decoding="async" />
                 </a>
 				

@@ -25,10 +25,9 @@ function dekorsever_org_data() {
 			'addressRegion'   => 'Московская область',
 			'addressCountry'  => 'RU',
 		],
-		// Как на странице «Контакты»: Пн-Сб 10:00-19:00, Вс 10:00-17:00.
+		// Как на странице «Контакты» и в шапке: Пн-Пт 9:00-18:00.
 		'hours'     => [
-			[ [ 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday' ], '10:00', '19:00' ],
-			[ [ 'Sunday' ], '10:00', '17:00' ],
+			[ [ 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday' ], '09:00', '18:00' ],
 		],
 		'area'      => 'Москва и Московская область',
 	];
